@@ -1,0 +1,67 @@
+project:
+  name: Cairo Air Quality and Weather Dataset
+  station_id: HECA
+  latitude: 30.1114
+  longitude: 31.4139
+  local_timezone: Africa/Cairo
+  target_timezone: UTC
+date_range:
+  start_date: '2022-08-04'
+  end_date: '2026-12-22'
+sources:
+  air_quality: https://air-quality-api.open-meteo.com/v1/air-quality
+  historical_weather: https://archive-api.open-meteo.com/v1/archive
+  airport_metar: https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py
+  station_metadata: https://mesonet.agron.iastate.edu/sites/networks.php?network=EG__ASOS
+api_settings:
+  timeout_seconds: 60
+  max_attempts: 5
+  retry_delay_seconds: 2
+  request_delay_seconds: 1
+  chunk_days: 31
+cleaning:
+  max_missing_gap_hours: 3
+  pm2_5_min: 0
+  pm10_min: 0
+  missing_policy: leave_missing
+  physical_screening:
+    pm2_5:
+    - 0
+    - 1000
+    pm10:
+    - 0
+    - 5000
+    temperature_2m:
+    - -60
+    - 60
+    relative_humidity_2m:
+    - 0
+    - 100
+    wind_speed_10m:
+    - 0
+    - 200
+    sknt:
+    - 0
+    - 100
+    alti:
+    - 25
+    - 35
+    relh:
+    - 0
+    - 100
+    drct:
+    - 0
+    - 360
+    vsby:
+    - 0
+    - 100
+integration:
+  metar_tolerance_minutes: 30
+paths:
+  raw: data/raw
+  interim: data/interim
+  rejected: data/rejected
+  final: data/final
+  reports: reports
+  figures: reports/figures
+  logs: logs

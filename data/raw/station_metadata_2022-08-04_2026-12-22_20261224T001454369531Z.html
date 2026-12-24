@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+        <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IEM :: Network Station Tables</title>
+    <meta name="description" content="Iowa State University, Iowa Environmental Mesonet">
+    <meta name="author" content="daryl herzmann akrherz@iastate.edu">
+
+    <link href="/vendor/bootstrap/5.3.6/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons for UI and navigation -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="/css/iastate-iem.css" rel="stylesheet">
+
+    <!-- Any page specific headextra content here -->
+    <link href="https://cdn.jsdelivr.net/npm/tom-select@2.4.3/dist/css/tom-select.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/tom-select@2.4.3/dist/css/tom-select.bootstrap5.css" rel="stylesheet">
+    <!-- Essential Social Tags -->
+    <meta property="og:title" content="IEM :: Network Station Tables">
+    <meta property="og:description" content="Iowa Environmental Mesonet of Iowa State University">
+    <meta property="og:image" content="https://mesonet.agron.iastate.edu/images/logo_large.png">
+    <meta property="og:url" content="https://mesonet.agron.iastate.edu/sites/networks.php?network=EG__ASOS">
+        <meta name="twitter:card" content="summary">
+
+    <!-- Non-essential -->
+    <meta name="twitter:creator" content="@akrherz">
+    <!-- Le fav and touch icons -->
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/apple-touch-icon-precomposed.png">
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/apple-touch-icon-precomposed.png">
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="/apple-touch-icon-precomposed.png">
+    <link rel="apple-touch-icon-precomposed" href="/apple-touch-icon-precomposed.png">
+  </head>
+
+  <body>
+    <a href="#main-content" class="visually-hidden-focusable">Skip to main content</a>
+<header>
+<!-- Mobile navbar: Simple single row with logo, search, and hamburger -->
+<nav class="navbar-site d-block d-lg-none" aria-label="Utility navigation">
+    <div class="container">
+        <div class="mobile-navbar-row d-flex align-items-center">
+            <div class="mobile-logo me-2">
+                <a href="/" title="Home">
+                    <img src="/images/logo_small.png" alt="IEM" height="30">
+                </a>
+            </div>
+            
+            <div class="mobile-search flex-fill me-2">
+                <form action="/search" method="GET" role="search">
+                    <input name="q" aria-label="Search" title="Search" placeholder="Search 'DSM' 'autoplot 100' 'street address'" type="text" class="form-control form-control-sm">
+                </form>
+            </div>
+            
+            <div class="mobile-menu d-flex align-items-center">
+                <!-- Utility toggler removed per design: keep only primary-nav toggler -->
+                <button type="button" class="navbar-toggler p-1 ms-2" data-bs-toggle="collapse" data-bs-target="#navbar-menu-collapse" aria-controls="navbar-menu-collapse" aria-expanded="false" aria-label="Toggle primary navigation">
+                    <span class="navbar-toggler-icon"></span>
+                    <span class="visually-hidden">Primary navigation</span>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile site links (contact, disclaimer, apps) now unified target -->
+        <div class="collapse" id="mobile-nav-collapse">
+            <ul class="nav navbar-nav mobile-site-nav" aria-label="Utility navigation links">
+                <li class="nav-item"><a class="nav-link" href="/info/contacts.php">contact us</a></li>
+                <li class="nav-item"><a class="nav-link" href="/disclaimer.php">disclaimer</a></li>
+                <li class="nav-item"><a class="nav-link" href="/apps.php">apps</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Desktop navbar: ISU wordmark on left, search and links stacked on right -->
+<nav class="navbar-site d-none d-lg-block" aria-label="Utility navigation">
+    <div class="container">
+        <div class="desktop-navbar-row">
+            <div class="desktop-wordmark">
+                <a href="/" title="Home" class="wordmark-unit">
+                    <span class="wordmark-isu">Iowa State University</span>
+                    <span class="wordmark-unit-title">Iowa Environmental Mesonet</span>
+                </a>
+            </div>
+            
+            <div class="desktop-right">
+                <div class="desktop-search">
+                    <form action="/search" method="GET" role="search">
+                        <input name="q" aria-label="Search" title="Search" placeholder="Search 'DSM' 'autoplot 100' 'street address'" type="text" class="form-control">
+                    </form>
+                </div>
+                
+                <div class="desktop-links">
+                    <ul class="nav navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="/info/contacts.php">contact us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/disclaimer.php">disclaimer</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/apps.php">apps</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+</header>
+
+<!-- Main navigation menu navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom" aria-label="Primary navigation">
+    <div class="container">
+        <!-- Desktop IEM logo (visible in main nav on desktop) -->
+        <div class="d-none d-lg-block">
+            <a href="/"><img style="height: 50px;" alt="IEM" class="img-fluid float-start" src="/images/logo_small.png" /></a>
+        </div>
+        
+    <!-- Main navigation menu (collapsible on mobile) -->
+    <div class="navbar-collapse collapse" id="navbar-menu-collapse">
+            <div class="d-none d-lg-block">
+                <ul class="nav navbar-nav">
+                    <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+                        href="#" aria-label="Home resources menu"> <i class="bi bi-house-fill" aria-hidden="true"></i><span class="visually-hidden">Home resources</span> </a>
+                        <ul class="dropdown-menu">
+<li><a class="dropdown-item" href="/projects/iao/">Iowa Atmospheric Observatory</a></li>
+<li><a class="dropdown-item" href="/">Iowa Environmental Mesonet</a></li>
+<li><a class="dropdown-item" href="https://cocorahs.org">CoCoRaHS</a></li>
+<li><a class="dropdown-item" href="https://dailyerosion.org">Daily Erosion Project</a></li>
+<li><a class="dropdown-item" href="https://weather.im">Weather.IM Project</a></li>
+                        </ul>
+                    </li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Apps</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/apps.php">Application Index</a></li>
+<li><a class="dropdown-item" href="/plotting/auto/">Automated Data Plotting</a></li>
+<li><a class="dropdown-item" href="/climodat/">Climodat</a></li>
+<li><a class="dropdown-item" href="/climodat/monitor.php">Climodat Monitor</a></li>
+<li><a class="dropdown-item" href="/explorer/">IEM Explorer</a></li>
+<li><a class="dropdown-item" href="/rainfall/obhour.phtml">Hourly Precip</a></li>
+<li><a class="dropdown-item" href="/GIS/apps/rview/warnings.phtml">Interactive Radar</a></li>
+<li><a class="dropdown-item" href="/topics/pests/">Pest Maps + Forecasting</a></li>
+<li><a class="dropdown-item" href="/my/current.phtml">Sortable Currents</a></li>
+<li><a class="dropdown-item" href="/timemachine/">Time Machine</a></li>
+<li><a class="dropdown-item" href="/sites/windrose.phtml?station=AMW&amp;network=IA_ASOS">Wind Roses</a></li>
+</ul></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Areas</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/agweather/">Ag Weather/Climate Info</a></li>
+<li><a class="dropdown-item" href="/archive/">Archive Mainpage</a></li>
+<li><a class="dropdown-item" href="/climate/">Climate Mainpage</a></li>
+<li><a class="dropdown-item" href="/current/">Current Mainpage</a></li>
+<li><a class="dropdown-item" href="/dm/">Drought</a></li>
+<li><a class="dropdown-item" href="/GIS/">GIS Mainpage</a></li>
+<li><a class="dropdown-item" href="/nws/">NWS Mainpage</a></li>
+<li><a class="dropdown-item" href="/current/severe.phtml">Severe Weather Mainpage</a></li>
+</ul></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Datasets</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/COOP/extremes.php">Daily Climatology</a></li>
+<li><a class="dropdown-item" href="/request/daily.phtml">Daily Observations</a></li>
+<li><a class="dropdown-item" href="/info/datasets/">Dataset Documentation</a></li>
+<li><a class="dropdown-item" href="/iemre/">IEM Reanalysis</a></li>
+<li><a class="dropdown-item" href="/mos/">Model Output Statistics</a></li>
+<li><a class="dropdown-item" href="/docs/nexrad_mosaic/">NEXRAD Mosaic</a></li>
+<li><a class="dropdown-item" href="/request/gis/pireps.php">PIREP - Pilot Reports</a></li>
+<li><a class="dropdown-item" href="/roads/">Roads Mainpage</a></li>
+<li><a class="dropdown-item" href="/current/radar.phtml">RADAR &amp; Satellite</a></li>
+<li><a class="dropdown-item" href="/rainfall/">Rainfall Data</a></li>
+<li><a class="dropdown-item" href="/archive/raob/">Sounding Archive</a></li>
+<li><a class="dropdown-item" href="/smos/">Soil Moisture Satellite</a></li>
+</ul></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Info</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/info.php">Info Mainpage</a></li>
+<li><a class="dropdown-item" href="/onsite/features/past.php">Daily Features</a></li>
+<li><a class="dropdown-item" href="/info/links.php">Links</a></li>
+<li><a class="dropdown-item" href="/onsite/news.phtml">News</a></li>
+<li><a class="dropdown-item" href="/present/">Presentations</a></li>
+<li><a class="dropdown-item" href="/info/refs.php">Referenced By</a></li>
+<li><a class="dropdown-item" href="/sites/locate.php">Station Data and Metadata</a></li>
+<li><a class="dropdown-item" href="/QC/">Quality Control</a></li>
+<li><a class="dropdown-item" href="/info/variables.phtml">Variables</a></li>
+</ul></li>
+<li class="nav-item dropdown active"><a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Networks</a><ul class="dropdown-menu"><li><a class="dropdown-item active" href="/sites/networks.php">Network Tables</a></li>
+<li><a class="dropdown-item" href="/ASOS/">ASOS/AWOS Airports</a></li>
+<li><a class="dropdown-item" href="/cocorahs/">CoCoRaHS - Citizen Science</a></li>
+<li><a class="dropdown-item" href="/DCP/">DCP/HADS/SHEF - Hydrological</a></li>
+<li><a class="dropdown-item" href="/COOP/">NWS COOP - Daily Climate</a></li>
+<li><a class="dropdown-item" href="/agclimate/">ISU Soil Moisture</a></li>
+<li><a class="dropdown-item" href="/nstl_flux/">NLAE Flux</a></li>
+<li><a class="dropdown-item" href="/RWIS/">RWIS - Roadway Weather</a></li>
+<li><a class="dropdown-item" href="/scan/">SCAN - NRCS Soil Climate</a></li>
+<li><a class="dropdown-item" href="/other/">Other</a></li>
+<li><a class="dropdown-item" href="/uscrn/">US Climate Reference</a></li>
+</ul></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">NWS Data</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/nws/">NWS Mainpage</a></li>
+<li><a class="dropdown-item" href="/lsr/">Local Storm Report App</a></li>
+<li><a class="dropdown-item" href="/cow/">IEM Cow (SBW Verification)</a></li>
+<li><a class="dropdown-item" href="/raccoon/">IEM Raccoon (SBW Powerpoints)</a></li>
+<li><a class="dropdown-item" href="/river/">River Summary</a></li>
+<li><a class="dropdown-item" href="/GIS/goes.phtml">Satellite Data</a></li>
+<li><a class="dropdown-item" href="/vtec/search.php">Search for Warnings</a></li>
+<li><a class="dropdown-item" href="/nws/sps_search/">Special Weather Statement (SPS) Search</a></li>
+<li><a class="dropdown-item" href="/nws/spc_outlook_search/">SPC Convective Outlook / MCD Search</a></li>
+<li><a class="dropdown-item" href="/GIS/apps/rview/watch.phtml">SPC Watches</a></li>
+<li><a class="dropdown-item" href="/nws/text.php">Text Archives Mainpage</a></li>
+<li><a class="dropdown-item" href="/wx/afos/list.phtml">Text Listing by WFO/Center/Product</a></li>
+<li><a class="dropdown-item" href="/wx/afos/">Text by Product ID</a></li>
+<li><a class="dropdown-item" href="/vtec/">VTEC Browser</a></li>
+</ul></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Services</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/api/">API Mainpage</a></li>
+<li><a class="dropdown-item" href="/api/#cgi">CGI / Bulk Data</a></li>
+<li><a class="dropdown-item" href="/request/grx/">Gibson Ridge Placefiles</a></li>
+<li><a class="dropdown-item" href="/projects/iembot/">iembot</a></li>
+<li><a class="dropdown-item" href="/api/#json">JSON Webservices</a></li>
+<li><a class="dropdown-item" href="/request/ldm.php">LDM</a></li>
+<li><a class="dropdown-item" href="/request/maxcsv.py?help">Max CSV</a></li>
+<li><a class="dropdown-item" href="/ogc/">OGC Webservices</a></li>
+<li><a class="dropdown-item" href="/GIS/radmap_api.phtml">RadMap API</a></li>
+<li><a class="dropdown-item" href="/GIS/radview.phtml">RADAR Services</a></li>
+</ul></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Webcams</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/projects/webcam.php">Webcam mainpage</a></li>
+<li><a class="dropdown-item" href="/current/bloop.phtml">Build your own lapses</a></li>
+<li><a class="dropdown-item" href="/cool/">Cool lapses</a></li>
+<li><a class="dropdown-item" href="/current/viewer.phtml">IEM Webcam Viewer</a></li>
+<li><a class="dropdown-item" href="/current/isucams.phtml">ISU Campus Webcams</a></li>
+<li><a class="dropdown-item" href="/current/camlapse/">Recent lapses</a></li>
+<li><a class="dropdown-item" href="/current/webcam.php">Still images</a></li>
+</ul></li>
+                </ul>
+            </div>
+            <div class="d-lg-none py-2">
+                <div class="accordion" id="mobile-primary-nav-accordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="mobile-nav-home-heading">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#mobile-nav-home-collapse" aria-expanded="false"
+                                aria-controls="mobile-nav-home-collapse">Home</button>
+                        </h2>
+                        <div id="mobile-nav-home-collapse" class="accordion-collapse collapse"
+                            aria-labelledby="mobile-nav-home-heading" data-bs-parent="#mobile-primary-nav-accordion">
+                            <div class="accordion-body py-2">
+<a class="d-block py-1 text-decoration-none" href="/projects/iao/">Iowa Atmospheric Observatory</a>
+<a class="d-block py-1 text-decoration-none" href="/">Iowa Environmental Mesonet</a>
+<a class="d-block py-1 text-decoration-none" href="https://cocorahs.org">CoCoRaHS</a>
+<a class="d-block py-1 text-decoration-none" href="https://dailyerosion.org">Daily Erosion Project</a>
+<a class="d-block py-1 text-decoration-none" href="https://weather.im">Weather.IM Project</a>
+                            </div>
+                        </div>
+                    </div>
+<div class="accordion-item"><h2 class="accordion-header" id="mobile-nav-tab-0-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mobile-nav-tab-0-collapse" aria-expanded="false" aria-controls="mobile-nav-tab-0-collapse">Apps</button></h2><div id="mobile-nav-tab-0-collapse" class="accordion-collapse collapse" aria-labelledby="mobile-nav-tab-0-heading" data-bs-parent="#mobile-primary-nav-accordion"><div class="accordion-body py-2"><a class="d-block py-1 text-decoration-none" href="/apps.php">Application Index</a>
+<a class="d-block py-1 text-decoration-none" href="/plotting/auto/">Automated Data Plotting</a>
+<a class="d-block py-1 text-decoration-none" href="/climodat/">Climodat</a>
+<a class="d-block py-1 text-decoration-none" href="/climodat/monitor.php">Climodat Monitor</a>
+<a class="d-block py-1 text-decoration-none" href="/explorer/">IEM Explorer</a>
+<a class="d-block py-1 text-decoration-none" href="/rainfall/obhour.phtml">Hourly Precip</a>
+<a class="d-block py-1 text-decoration-none" href="/GIS/apps/rview/warnings.phtml">Interactive Radar</a>
+<a class="d-block py-1 text-decoration-none" href="/topics/pests/">Pest Maps + Forecasting</a>
+<a class="d-block py-1 text-decoration-none" href="/my/current.phtml">Sortable Currents</a>
+<a class="d-block py-1 text-decoration-none" href="/timemachine/">Time Machine</a>
+<a class="d-block py-1 text-decoration-none" href="/sites/windrose.phtml?station=AMW&amp;network=IA_ASOS">Wind Roses</a>
+</div></div></div>
+<div class="accordion-item"><h2 class="accordion-header" id="mobile-nav-tab-1-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mobile-nav-tab-1-collapse" aria-expanded="false" aria-controls="mobile-nav-tab-1-collapse">Areas</button></h2><div id="mobile-nav-tab-1-collapse" class="accordion-collapse collapse" aria-labelledby="mobile-nav-tab-1-heading" data-bs-parent="#mobile-primary-nav-accordion"><div class="accordion-body py-2"><a class="d-block py-1 text-decoration-none" href="/agweather/">Ag Weather/Climate Info</a>
+<a class="d-block py-1 text-decoration-none" href="/archive/">Archive Mainpage</a>
+<a class="d-block py-1 text-decoration-none" href="/climate/">Climate Mainpage</a>
+<a class="d-block py-1 text-decoration-none" href="/current/">Current Mainpage</a>
+<a class="d-block py-1 text-decoration-none" href="/dm/">Drought</a>
+<a class="d-block py-1 text-decoration-none" href="/GIS/">GIS Mainpage</a>
+<a class="d-block py-1 text-decoration-none" href="/nws/">NWS Mainpage</a>
+<a class="d-block py-1 text-decoration-none" href="/current/severe.phtml">Severe Weather Mainpage</a>
+</div></div></div>
+<div class="accordion-item"><h2 class="accordion-header" id="mobile-nav-tab-2-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mobile-nav-tab-2-collapse" aria-expanded="false" aria-controls="mobile-nav-tab-2-collapse">Datasets</button></h2><div id="mobile-nav-tab-2-collapse" class="accordion-collapse collapse" aria-labelledby="mobile-nav-tab-2-heading" data-bs-parent="#mobile-primary-nav-accordion"><div class="accordion-body py-2"><a class="d-block py-1 text-decoration-none" href="/COOP/extremes.php">Daily Climatology</a>
+<a class="d-block py-1 text-decoration-none" href="/request/daily.phtml">Daily Observations</a>
+<a class="d-block py-1 text-decoration-none" href="/info/datasets/">Dataset Documentation</a>
+<a class="d-block py-1 text-decoration-none" href="/iemre/">IEM Reanalysis</a>
+<a class="d-block py-1 text-decoration-none" href="/mos/">Model Output Statistics</a>
+<a class="d-block py-1 text-decoration-none" href="/docs/nexrad_mosaic/">NEXRAD Mosaic</a>
+<a class="d-block py-1 text-decoration-none" href="/request/gis/pireps.php">PIREP - Pilot Reports</a>
+<a class="d-block py-1 text-decoration-none" href="/roads/">Roads Mainpage</a>
+<a class="d-block py-1 text-decoration-none" href="/current/radar.phtml">RADAR &amp; Satellite</a>
+<a class="d-block py-1 text-decoration-none" href="/rainfall/">Rainfall Data</a>
+<a class="d-block py-1 text-decoration-none" href="/archive/raob/">Sounding Archive</a>
+<a class="d-block py-1 text-decoration-none" href="/smos/">Soil Moisture Satellite</a>
+</div></div></div>
+<div class="accordion-item"><h2 class="accordion-header" id="mobile-nav-tab-3-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mobile-nav-tab-3-collapse" aria-expanded="false" aria-controls="mobile-nav-tab-3-collapse">Info</button></h2><div id="mobile-nav-tab-3-collapse" class="accordion-collapse collapse" aria-labelledby="mobile-nav-tab-3-heading" data-bs-parent="#mobile-primary-nav-accordion"><div class="accordion-body py-2"><a class="d-block py-1 text-decoration-none" href="/info.php">Info Mainpage</a>
+<a class="d-block py-1 text-decoration-none" href="/onsite/features/past.php">Daily Features</a>
+<a class="d-block py-1 text-decoration-none" href="/info/links.php">Links</a>
+<a class="d-block py-1 text-decoration-none" href="/onsite/news.phtml">News</a>
+<a class="d-block py-1 text-decoration-none" href="/present/">Presentations</a>
+<a class="d-block py-1 text-decoration-none" href="/info/refs.php">Referenced By</a>
+<a class="d-block py-1 text-decoration-none" href="/sites/locate.php">Station Data and Metadata</a>
+<a class="d-block py-1 text-decoration-none" href="/QC/">Quality Control</a>
+<a class="d-block py-1 text-decoration-none" href="/info/variables.phtml">Variables</a>
+</div></div></div>
+<div class="accordion-item"><h2 class="accordion-header" id="mobile-nav-tab-4-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mobile-nav-tab-4-collapse" aria-expanded="false" aria-controls="mobile-nav-tab-4-collapse">Networks</button></h2><div id="mobile-nav-tab-4-collapse" class="accordion-collapse collapse" aria-labelledby="mobile-nav-tab-4-heading" data-bs-parent="#mobile-primary-nav-accordion"><div class="accordion-body py-2"><a class="d-block py-1 text-decoration-none fw-semibold text-primary" href="/sites/networks.php">Network Tables</a>
+<a class="d-block py-1 text-decoration-none" href="/ASOS/">ASOS/AWOS Airports</a>
+<a class="d-block py-1 text-decoration-none" href="/cocorahs/">CoCoRaHS - Citizen Science</a>
+<a class="d-block py-1 text-decoration-none" href="/DCP/">DCP/HADS/SHEF - Hydrological</a>
+<a class="d-block py-1 text-decoration-none" href="/COOP/">NWS COOP - Daily Climate</a>
+<a class="d-block py-1 text-decoration-none" href="/agclimate/">ISU Soil Moisture</a>
+<a class="d-block py-1 text-decoration-none" href="/nstl_flux/">NLAE Flux</a>
+<a class="d-block py-1 text-decoration-none" href="/RWIS/">RWIS - Roadway Weather</a>
+<a class="d-block py-1 text-decoration-none" href="/scan/">SCAN - NRCS Soil Climate</a>
+<a class="d-block py-1 text-decoration-none" href="/other/">Other</a>
+<a class="d-block py-1 text-decoration-none" href="/uscrn/">US Climate Reference</a>
+</div></div></div>
+<div class="accordion-item"><h2 class="accordion-header" id="mobile-nav-tab-5-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mobile-nav-tab-5-collapse" aria-expanded="false" aria-controls="mobile-nav-tab-5-collapse">NWS Data</button></h2><div id="mobile-nav-tab-5-collapse" class="accordion-collapse collapse" aria-labelledby="mobile-nav-tab-5-heading" data-bs-parent="#mobile-primary-nav-accordion"><div class="accordion-body py-2"><a class="d-block py-1 text-decoration-none" href="/nws/">NWS Mainpage</a>
+<a class="d-block py-1 text-decoration-none" href="/lsr/">Local Storm Report App</a>
+<a class="d-block py-1 text-decoration-none" href="/cow/">IEM Cow (SBW Verification)</a>
+<a class="d-block py-1 text-decoration-none" href="/raccoon/">IEM Raccoon (SBW Powerpoints)</a>
+<a class="d-block py-1 text-decoration-none" href="/river/">River Summary</a>
+<a class="d-block py-1 text-decoration-none" href="/GIS/goes.phtml">Satellite Data</a>
+<a class="d-block py-1 text-decoration-none" href="/vtec/search.php">Search for Warnings</a>
+<a class="d-block py-1 text-decoration-none" href="/nws/sps_search/">Special Weather Statement (SPS) Search</a>
+<a class="d-block py-1 text-decoration-none" href="/nws/spc_outlook_search/">SPC Convective Outlook / MCD Search</a>
+<a class="d-block py-1 text-decoration-none" href="/GIS/apps/rview/watch.phtml">SPC Watches</a>
+<a class="d-block py-1 text-decoration-none" href="/nws/text.php">Text Archives Mainpage</a>
+<a class="d-block py-1 text-decoration-none" href="/wx/afos/list.phtml">Text Listing by WFO/Center/Product</a>
+<a class="d-block py-1 text-decoration-none" href="/wx/afos/">Text by Product ID</a>
+<a class="d-block py-1 text-decoration-none" href="/vtec/">VTEC Browser</a>
+</div></div></div>
+<div class="accordion-item"><h2 class="accordion-header" id="mobile-nav-tab-6-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mobile-nav-tab-6-collapse" aria-expanded="false" aria-controls="mobile-nav-tab-6-collapse">Services</button></h2><div id="mobile-nav-tab-6-collapse" class="accordion-collapse collapse" aria-labelledby="mobile-nav-tab-6-heading" data-bs-parent="#mobile-primary-nav-accordion"><div class="accordion-body py-2"><a class="d-block py-1 text-decoration-none" href="/api/">API Mainpage</a>
+<a class="d-block py-1 text-decoration-none" href="/api/#cgi">CGI / Bulk Data</a>
+<a class="d-block py-1 text-decoration-none" href="/request/grx/">Gibson Ridge Placefiles</a>
+<a class="d-block py-1 text-decoration-none" href="/projects/iembot/">iembot</a>
+<a class="d-block py-1 text-decoration-none" href="/api/#json">JSON Webservices</a>
+<a class="d-block py-1 text-decoration-none" href="/request/ldm.php">LDM</a>
+<a class="d-block py-1 text-decoration-none" href="/request/maxcsv.py?help">Max CSV</a>
+<a class="d-block py-1 text-decoration-none" href="/ogc/">OGC Webservices</a>
+<a class="d-block py-1 text-decoration-none" href="/GIS/radmap_api.phtml">RadMap API</a>
+<a class="d-block py-1 text-decoration-none" href="/GIS/radview.phtml">RADAR Services</a>
+</div></div></div>
+<div class="accordion-item"><h2 class="accordion-header" id="mobile-nav-tab-7-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mobile-nav-tab-7-collapse" aria-expanded="false" aria-controls="mobile-nav-tab-7-collapse">Webcams</button></h2><div id="mobile-nav-tab-7-collapse" class="accordion-collapse collapse" aria-labelledby="mobile-nav-tab-7-heading" data-bs-parent="#mobile-primary-nav-accordion"><div class="accordion-body py-2"><a class="d-block py-1 text-decoration-none" href="/projects/webcam.php">Webcam mainpage</a>
+<a class="d-block py-1 text-decoration-none" href="/current/bloop.phtml">Build your own lapses</a>
+<a class="d-block py-1 text-decoration-none" href="/cool/">Cool lapses</a>
+<a class="d-block py-1 text-decoration-none" href="/current/viewer.phtml">IEM Webcam Viewer</a>
+<a class="d-block py-1 text-decoration-none" href="/current/isucams.phtml">ISU Campus Webcams</a>
+<a class="d-block py-1 text-decoration-none" href="/current/camlapse/">Recent lapses</a>
+<a class="d-block py-1 text-decoration-none" href="/current/webcam.php">Still images</a>
+</div></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+<main role="main" id="main-content">
+<div class="container-fluid">
+<div class="card mb-4">
+<div class="card-header">
+<h3 class="mb-0">Network Location Tables</h3>
+</div>
+<div class="card-body">
+
+<div class="card float-end" style="width: 300px;">
+<div class="card-body">
+<a href="new-rss.php"><img src="/images/rss.gif" style="border: 0px;" alt="RSS" /></a> Feed of newly
+added stations.
+
+<div class="mt-3">
+<strong>Special Table Requests</strong>
+<ul class="list-unstyled mt-2">
+ <li><a href="networks.php?special=allasos&format=gempak&nohtml">Global METAR in GEMPAK Format</a></li>
+ <li><a href="networks.php?special=allasos&format=csv&nohtml">Global METAR in CSV Format</a></li>
+ <li><a href="/geojson/network/AZOS.geojson">Global METAR/ASOS in GeoJSON</a></li>
+ <li><a href="networks.php?special=alldcp&format=csv&nohtml">All DCPs in CSV Format</a></li>
+ <li><a href="networks.php?network=HAS_HML">Sites with HML Coverage</a></li>
+</ul>
+</div>
+</div>
+</div>
+
+
+<p>With this form, you can generate a station table for any
+of the networks listed below.  If there is a particular format for a station
+table that you need, please <a href="/info/contacts.php">let us know</a>.</p>
+
+<form method="GET" action="networks.php" name="networkSelect">
+
+
+<div class="row mb-3">
+<div class="col-md-6">
+<label for="network" class="form-label"><strong>Select Observing Network:</strong></label>
+<select name="network" class="iemselect2"><option value="_ALL_">[_ALL_] All Networks</option><option value="HAS_HML">[HAS_HML] Stations with HML Data</option><option value="AF__ASOS">[AF__ASOS] Afghanistan ASOS</option><option value="AL_ASOS">[AL_ASOS] Alabama ASOS</option><option value="AL_COCORAHS">[AL_COCORAHS] Alabama CoCoRaHS</option><option value="AL_COOP">[AL_COOP] Alabama COOP</option><option value="AL_DCP">[AL_DCP] Alabama DCP</option><option value="ALCLIMATE">[ALCLIMATE] Alabama Long Term Climate Sites</option><option value="AK_ASOS">[AK_ASOS] Alaska ASOS</option><option value="AK_COCORAHS">[AK_COCORAHS] Alaska CoCoRaHS</option><option value="AK_COOP">[AK_COOP] Alaska COOP</option><option value="AK_DCP">[AK_DCP] Alaska DCP</option><option value="AKCLIMATE">[AKCLIMATE] Alaska Long Term Climate</option><option value="AK_RWIS">[AK_RWIS] Alaska RWIS</option><option value="AL__ASOS">[AL__ASOS] Albania ASOS</option><option value="CA_AB_ASOS">[CA_AB_ASOS] Alberta CA ASOS</option><option value="CA_AB_DCP">[CA_AB_DCP] Alberta CA DCP</option><option value="DZ__ASOS">[DZ__ASOS] Algeria ASOS</option><option value="AS_ASOS">[AS_ASOS] American Samoa ASOS</option><option value="AS_COCORAHS">[AS_COCORAHS] American Samoa CoCoRaHS</option><option value="ASCLIMATE">[ASCLIMATE] American Somoa Long Term Climate Sites</option><option value="AO__ASOS">[AO__ASOS] Angola ASOS</option><option value="AI__ASOS">[AI__ASOS] Anguilla ASOS</option><option value="AQ__ASOS">[AQ__ASOS] Antarctica ASOS</option><option value="AG__ASOS">[AG__ASOS] Antigua and Barbuda ASOS</option><option value="AG__DCP">[AG__DCP] Antigua and Barbuda DCP</option><option value="AR__ASOS">[AR__ASOS] Argentina ASOS</option><option value="AZ_ASOS">[AZ_ASOS] Arizona ASOS</option><option value="AZ_COCORAHS">[AZ_COCORAHS] Arizona CoCoRaHS</option><option value="AZ_COOP">[AZ_COOP] Arizona COOP</option><option value="AZ_DCP">[AZ_DCP] Arizona DCP</option><option value="AZCLIMATE">[AZCLIMATE] Arizona Long Term Climate Sites</option><option value="AZ_RWIS">[AZ_RWIS] Arizona RWIS</option><option value="AR_ASOS">[AR_ASOS] Arkansas ASOS</option><option value="AR_COCORAHS">[AR_COCORAHS] Arkansas CoCoRaHS</option><option value="AR_COOP">[AR_COOP] Arkansas COOP</option><option value="AR_DCP">[AR_DCP] Arkansas DCP</option><option value="ARCLIMATE">[ARCLIMATE] Arkansas Long Term Climate Sites</option><option value="AR_RWIS">[AR_RWIS] Arkansas RWIS</option><option value="AM__ASOS">[AM__ASOS] Armenia ASOS</option><option value="AW__ASOS">[AW__ASOS] Aruba ASOS</option><option value="AU__ASOS">[AU__ASOS] Australia ASOS</option><option value="AT__ASOS">[AT__ASOS] Austria ASOS</option><option value="AZ__ASOS">[AZ__ASOS] Azerbaijan ASOS</option><option value="BS__ASOS">[BS__ASOS] Bahamas ASOS</option><option value="BHS_COCORAHS">[BHS_COCORAHS] Bahamas CoCoRaHS</option><option value="BH__ASOS">[BH__ASOS] Bahrain ASOS</option><option value="BD__ASOS">[BD__ASOS] Bangladesh ASOS</option><option value="BD__DCP">[BD__DCP] Bangladesh DCP</option><option value="BB__ASOS">[BB__ASOS] Barbados ASOS</option><option value="BY__ASOS">[BY__ASOS] Belarus ASOS</option><option value="BE__ASOS">[BE__ASOS] Belgium ASOS</option><option value="BZ__ASOS">[BZ__ASOS] Belize ASOS</option><option value="BJ__ASOS">[BJ__ASOS] Benin ASOS</option><option value="BM__ASOS">[BM__ASOS] Bermuda ASOS</option><option value="BM__DCP">[BM__DCP] Bermuda DCP</option><option value="BT__ASOS">[BT__ASOS] Bhutan ASOS</option><option value="BO__ASOS">[BO__ASOS] Bolivia ASOS</option><option value="BA__ASOS">[BA__ASOS] Bosnia and Herzegovina ASOS</option><option value="BW__ASOS">[BW__ASOS] Botswana ASOS</option><option value="BR__ASOS">[BR__ASOS] Brazil ASOS</option><option value="CA_BC_ASOS">[CA_BC_ASOS] British Columbia CA ASOS</option><option value="CA_BC_DCP">[CA_BC_DCP] British Columbia CA DCP</option><option value="IO__ASOS">[IO__ASOS] British Indian Ocean Territory ASOS</option><option value="VG__ASOS">[VG__ASOS] British Virgin Islands ASOS</option><option value="BG__ASOS">[BG__ASOS] Bulgaria ASOS</option><option value="BF__ASOS">[BF__ASOS] Burkina Faso ASOS</option><option value="BI__ASOS">[BI__ASOS] Burundi ASOS</option><option value="CA_ASOS">[CA_ASOS] California ASOS</option><option value="CA_COCORAHS">[CA_COCORAHS] California CoCoRaHS</option><option value="CA_COOP">[CA_COOP] California COOP</option><option value="CA_DCP">[CA_DCP] California DCP</option><option value="CACLIMATE">[CACLIMATE] California Long Term Climate Sites</option><option value="CA_RWIS">[CA_RWIS] California RWIS</option><option value="KH__ASOS">[KH__ASOS] Cambodia ASOS</option><option value="CM__ASOS">[CM__ASOS] Cameroon ASOS</option><option value="CAN_COCORAHS">[CAN_COCORAHS] Canada CoCoRaHS</option><option value="CA_NB_DCP">[CA_NB_DCP] Canada New Brunswick DCP</option><option value="CA_PQ_DCP">[CA_PQ_DCP] Canada PQ DCP</option><option value="CA_SK_DCP">[CA_SK_DCP] Canada Saskatchewan DCP</option><option value="CA_YT_DCP">[CA_YT_DCP] Canada Yukon DCP</option><option value="CV__ASOS">[CV__ASOS] Cape Verde ASOS</option><option value="CF__ASOS">[CF__ASOS] Central African Republic ASOS</option><option value="TD__ASOS">[TD__ASOS] Chad ASOS</option><option value="CL__ASOS">[CL__ASOS] Chile ASOS</option><option value="CN__ASOS">[CN__ASOS] China ASOS</option><option value="CO__ASOS">[CO__ASOS] Colombia ASOS</option><option value="CO_ASOS">[CO_ASOS] Colorado ASOS</option><option value="CO_COCORAHS">[CO_COCORAHS] Colorado CoCoRaHS</option><option value="CO_COOP">[CO_COOP] Colorado COOP</option><option value="CO_DCP">[CO_DCP] Colorado DCP</option><option value="COCLIMATE">[COCLIMATE] Colorado Long Term Climate Sites</option><option value="CO_RWIS">[CO_RWIS] Colorado RWIS</option><option value="KM__ASOS">[KM__ASOS] Comoros ASOS</option><option value="CG__ASOS">[CG__ASOS] Congo ASOS</option><option value="CT_ASOS">[CT_ASOS] Connecticut ASOS</option><option value="CT_COCORAHS">[CT_COCORAHS] Connecticut CoCoRaHS</option><option value="CT_COOP">[CT_COOP] Connecticut COOP</option><option value="CT_DCP">[CT_DCP] Connecticut DCP</option><option value="CTCLIMATE">[CTCLIMATE] Connecticut Long Term Climate Sites</option><option value="CT_RWIS">[CT_RWIS] Connecticut RWIS</option><option value="CK__ASOS">[CK__ASOS] Cook Islands ASOS</option><option value="CR__ASOS">[CR__ASOS] Costa Rica ASOS</option><option value="HR__ASOS">[HR__ASOS] Croatia ASOS</option><option value="CU__ASOS">[CU__ASOS] Cuba ASOS</option><option value="CWSU">[CWSU] CWSU</option><option value="CY__ASOS">[CY__ASOS] Cyprus ASOS</option><option value="CZ__ASOS">[CZ__ASOS] Czech Republic ASOS</option><option value="DC_COCORAHS">[DC_COCORAHS] DC CoCoRaHS</option><option value="DE_ASOS">[DE_ASOS] Delaware ASOS</option><option value="DE_COCORAHS">[DE_COCORAHS] Delaware CoCoRaHS</option><option value="DE_COOP">[DE_COOP] Delaware COOP</option><option value="DE_DCP">[DE_DCP] Delaware DCP</option><option value="DECLIMATE">[DECLIMATE] Delaware Long Term Climate Sites</option><option value="DE_RWIS">[DE_RWIS] Delaware RWIS</option><option value="CD__ASOS">[CD__ASOS] Democratic Republic of the Congo ASOS</option><option value="DK__ASOS">[DK__ASOS] Denmark ASOS</option><option value="DC_COOP">[DC_COOP] District of Columbia COOP</option><option value="DC_DCP">[DC_DCP] District of Columbia DCP</option><option value="DCCLIMATE">[DCCLIMATE] District of Columbia Long Term Climate Sites</option><option value="DJ__ASOS">[DJ__ASOS] Djibouti ASOS</option><option value="DM__ASOS">[DM__ASOS] Dominica ASOS</option><option value="DO__ASOS">[DO__ASOS] Dominican Republic ASOS</option><option value="EC__ASOS">[EC__ASOS] Ecuador ASOS</option><option value="EG__ASOS" selected>[EG__ASOS] Egypt ASOS</option><option value="SV__ASOS">[SV__ASOS] El Salvador ASOS</option><option value="SV__DCP">[SV__DCP] El Salvador DCP</option><option value="GQ__ASOS">[GQ__ASOS] Equatorial Guinea ASOS</option><option value="EE__ASOS">[EE__ASOS] Estonia ASOS</option><option value="SZ__ASOS">[SZ__ASOS] Eswatini ASOS</option><option value="ET__ASOS">[ET__ASOS] Ethiopia ASOS</option><option value="FK__ASOS">[FK__ASOS] Falkland Islands ASOS</option><option value="FM__ASOS">[FM__ASOS] Federated States of Micronesia ASOS</option><option value="FM__DCP">[FM__DCP] Federated States of Micronesia DCP</option><option value="FJ__ASOS">[FJ__ASOS] Fiji ASOS</option><option value="FI__ASOS">[FI__ASOS] Finland ASOS</option><option value="FL_ASOS">[FL_ASOS] Florida ASOS</option><option value="FL_COCORAHS">[FL_COCORAHS] Florida CoCoRaHS</option><option value="FL_COOP">[FL_COOP] Florida COOP</option><option value="FL_DCP">[FL_DCP] Florida DCP</option><option value="FLCLIMATE">[FLCLIMATE] Florida Long Term Climate Sites</option><option value="FL_RWIS">[FL_RWIS] Florida RWIS</option><option value="FR__ASOS">[FR__ASOS] France ASOS</option><option value="PF__ASOS">[PF__ASOS] French Polynesia ASOS</option><option value="GA__ASOS">[GA__ASOS] Gabon ASOS</option><option value="GM__ASOS">[GM__ASOS] Gambia ASOS</option><option value="GA_ASOS">[GA_ASOS] Georgia ASOS</option><option value="GA_COCORAHS">[GA_COCORAHS] Georgia CoCoRaHS</option><option value="GA_COOP">[GA_COOP] Georgia COOP</option><option value="GE__ASOS">[GE__ASOS] Georgia (Country) ASOS</option><option value="GA_DCP">[GA_DCP] Georgia DCP</option><option value="GACLIMATE">[GACLIMATE] Georgia Long Term Climate Sites</option><option value="GA_RWIS">[GA_RWIS] Georgia RWIS</option><option value="DE__ASOS">[DE__ASOS] Germany ASOS</option><option value="GH__ASOS">[GH__ASOS] Ghana ASOS</option><option value="GI__ASOS">[GI__ASOS] Gibraltar ASOS</option><option value="GLDNWS">[GLDNWS] Goodland NWS AWOS</option><option value="KY__ASOS">[KY__ASOS] Grand Cayman ASOS</option><option value="GB__ASOS">[GB__ASOS] Great Britain ASOS</option><option value="GR__ASOS">[GR__ASOS] Greece ASOS</option><option value="GL__ASOS">[GL__ASOS] Greenland ASOS</option><option value="GD__ASOS">[GD__ASOS] Grenada ASOS</option><option value="GP__ASOS">[GP__ASOS] Guadeloupe ASOS</option><option value="GU_ASOS">[GU_ASOS] Guam ASOS</option><option value="GU_COCORAHS">[GU_COCORAHS] Guam CoCoRaHS</option><option value="GU_DCP">[GU_DCP] Guam DCP</option><option value="GUCLIMATE">[GUCLIMATE] Guam Long Term Climate Sites</option><option value="GT__ASOS">[GT__ASOS] Guatemala ASOS</option><option value="GT__DCP">[GT__DCP] Guatemala DCP</option><option value="GN__ASOS">[GN__ASOS] Guinea ASOS</option><option value="GW__ASOS">[GW__ASOS] Guinea-Bissau ASOS</option><option value="GY__ASOS">[GY__ASOS] Guyana ASOS</option><option value="HT__ASOS">[HT__ASOS] Haiti ASOS</option><option value="HI_ASOS">[HI_ASOS] Hawaii ASOS</option><option value="HI_COCORAHS">[HI_COCORAHS] Hawaii CoCoRaHS</option><option value="HI_COOP">[HI_COOP] Hawaii COOP</option><option value="HI_DCP">[HI_DCP] Hawaii DCP</option><option value="HICLIMATE">[HICLIMATE] Hawaii Long Term Climate</option><option value="HN__ASOS">[HN__ASOS] Honduras ASOS</option><option value="HN__DCP">[HN__DCP] Hondurus DCP</option><option value="HK__ASOS">[HK__ASOS] Hong Kong ASOS</option><option value="HU__ASOS">[HU__ASOS] Hungary ASOS</option><option value="IS__ASOS">[IS__ASOS] Iceland ASOS</option><option value="ID_ASOS">[ID_ASOS] Idaho ASOS</option><option value="ID_COCORAHS">[ID_COCORAHS] Idaho CoCoRaHS</option><option value="ID_COOP">[ID_COOP] Idaho COOP</option><option value="ID_DCP">[ID_DCP] Idaho DCP</option><option value="IDCLIMATE">[IDCLIMATE] Idaho Long Term Climate Sites</option><option value="ID_RWIS">[ID_RWIS] Idaho RWIS</option><option value="IL_ASOS">[IL_ASOS] Illinois ASOS</option><option value="IL_COCORAHS">[IL_COCORAHS] Illinois CoCoRaHS</option><option value="IL_COOP">[IL_COOP] Illinois COOP</option><option value="IL_DCP">[IL_DCP] Illinois DCP</option><option value="ILCLIMATE">[ILCLIMATE] Illinois Long Term Climate Sites</option><option value="IL_RWIS">[IL_RWIS] Illinois RWIS</option><option value="IN__ASOS">[IN__ASOS] India ASOS</option><option value="IN_ASOS">[IN_ASOS] Indiana ASOS</option><option value="IN_COCORAHS">[IN_COCORAHS] Indiana CoCoRaHS</option><option value="IN_COOP">[IN_COOP] Indiana COOP</option><option value="IN_DCP">[IN_DCP] Indiana DCP</option><option value="INCLIMATE">[INCLIMATE] Indiana Long Term Climate Sites</option><option value="IN_RWIS">[IN_RWIS] Indiana RWIS</option><option value="ID__ASOS">[ID__ASOS] Indonesia ASOS</option><option value="IA_ASOS">[IA_ASOS] Iowa ASOS</option><option value="IA_COCORAHS">[IA_COCORAHS] Iowa CoCoRaHS</option><option value="IA_COOP">[IA_COOP] Iowa COOP</option><option value="IA_DCP">[IA_DCP] Iowa DCP</option><option value="IA_HPD">[IA_HPD] Iowa HPD Sites</option><option value="IACLIMATE">[IACLIMATE] Iowa Long Term Climate Sites</option><option value="IA_RWIS">[IA_RWIS] Iowa RWIS</option><option value="ISUAG">[ISUAG] Iowa State Univ Ag Climate</option><option value="ISUSM">[ISUSM] Iowa State Univ Soil Moisture</option><option value="IR__ASOS">[IR__ASOS] Iran ASOS</option><option value="IQ__ASOS">[IQ__ASOS] Iraq ASOS</option><option value="IE__ASOS">[IE__ASOS] Ireland ASOS</option><option value="IL__ASOS">[IL__ASOS] Israel ASOS</option><option value="IT__ASOS">[IT__ASOS] Italy ASOS</option><option value="CI__ASOS">[CI__ASOS] Ivory Coast ASOS</option><option value="JM__ASOS">[JM__ASOS] Jamaica ASOS</option><option value="JP__ASOS">[JP__ASOS] Japan ASOS</option><option value="JO__ASOS">[JO__ASOS] Jordan ASOS</option><option value="KS_ASOS">[KS_ASOS] Kansas ASOS</option><option value="KS_COCORAHS">[KS_COCORAHS] Kansas CoCoRaHS</option><option value="KS_COOP">[KS_COOP] Kansas COOP</option><option value="KS_DCP">[KS_DCP] Kansas DCP</option><option value="KSCLIMATE">[KSCLIMATE] Kansas Long Term Climate Sites</option><option value="KS_RWIS">[KS_RWIS] Kansas RWIS</option><option value="KZ__ASOS">[KZ__ASOS] Kazakhstan ASOS</option><option value="KCCI">[KCCI] KCCI-TV SchoolNet</option><option value="KELO">[KELO] KELO-TV WeatherNet</option><option value="KY_ASOS">[KY_ASOS] Kentucky ASOS</option><option value="KY_COCORAHS">[KY_COCORAHS] Kentucky CoCoRaHS</option><option value="KY_COOP">[KY_COOP] Kentucky COOP</option><option value="KY_DCP">[KY_DCP] Kentucky DCP</option><option value="KYCLIMATE">[KYCLIMATE] Kentucky Long Term Climate Sites</option><option value="KY_RWIS">[KY_RWIS] Kentucky RWIS</option><option value="KE__ASOS">[KE__ASOS] Kenya ASOS</option><option value="KIMT">[KIMT] KIMT-TV StormNet</option><option value="KI__ASOS">[KI__ASOS] Kiribati ASOS</option><option value="KW__ASOS">[KW__ASOS] Kuwait ASOS</option><option value="KG__ASOS">[KG__ASOS] Kyrgyzstan ASOS</option><option value="LA__ASOS">[LA__ASOS] Lao ASOS</option><option value="LV__ASOS">[LV__ASOS] Latvia ASOS</option><option value="LB__ASOS">[LB__ASOS] Lebanon ASOS</option><option value="LS__ASOS">[LS__ASOS] Lesotho ASOS</option><option value="LR__ASOS">[LR__ASOS] Liberia ASOS</option><option value="LY__ASOS">[LY__ASOS] Libya ASOS</option><option value="LT__ASOS">[LT__ASOS] Lithuania ASOS</option><option value="LA_ASOS">[LA_ASOS] Louisiana ASOS</option><option value="LA_COCORAHS">[LA_COCORAHS] Louisiana CoCoRaHS</option><option value="LA_COOP">[LA_COOP] Louisiana COOP</option><option value="LA_DCP">[LA_DCP] Louisiana DCP</option><option value="LACLIMATE">[LACLIMATE] Louisiana Long Term Climate Sites</option><option value="LU__ASOS">[LU__ASOS] Luxembourg ASOS</option><option value="MK__ASOS">[MK__ASOS] Macedonia ASOS</option><option value="MG__ASOS">[MG__ASOS] Madagascar ASOS</option><option value="ME_ASOS">[ME_ASOS] Maine ASOS</option><option value="ME_COCORAHS">[ME_COCORAHS] Maine CoCoRaHS</option><option value="ME_COOP">[ME_COOP] Maine COOP</option><option value="ME_DCP">[ME_DCP] Maine DCP</option><option value="MECLIMATE">[MECLIMATE] Maine Long Term Climate Sites</option><option value="ME_RWIS">[ME_RWIS] Maine RWIS</option><option value="MW__ASOS">[MW__ASOS] Malawi ASOS</option><option value="MY__ASOS">[MY__ASOS] Malaysia ASOS</option><option value="MV__ASOS">[MV__ASOS] Maldives ASOS</option><option value="ML__ASOS">[ML__ASOS] Mali ASOS</option><option value="CA_MB_ASOS">[CA_MB_ASOS] Manitoba CA ASOS</option><option value="CA_MB_DCP">[CA_MB_DCP] Manitoba CA DCP</option><option value="MH__ASOS">[MH__ASOS] Marshall Islands ASOS</option><option value="MH__COOP">[MH__COOP] Marshall Islands COOP</option><option value="MH__DCP">[MH__DCP] Marshall Islands DCP</option><option value="MD_ASOS">[MD_ASOS] Maryland ASOS</option><option value="MD_COCORAHS">[MD_COCORAHS] Maryland CoCoRaHS</option><option value="MD_COOP">[MD_COOP] Maryland COOP</option><option value="MD_DCP">[MD_DCP] Maryland DCP</option><option value="MDCLIMATE">[MDCLIMATE] Maryland Long Term Climate Sites</option><option value="MD_RWIS">[MD_RWIS] Maryland RWIS</option><option value="MA_ASOS">[MA_ASOS] Massachusetts ASOS</option><option value="MA_COCORAHS">[MA_COCORAHS] Massachusetts CoCoRaHS</option><option value="MA_COOP">[MA_COOP] Massachusetts COOP</option><option value="MA_DCP">[MA_DCP] Massachusetts DCP</option><option value="MACLIMATE">[MACLIMATE] Massachusetts Long Term Climate Sites</option><option value="MA_RWIS">[MA_RWIS] Massachusetts RWIS</option><option value="MR__ASOS">[MR__ASOS] Mauritania ASOS</option><option value="MU__ASOS">[MU__ASOS] Mauritius ASOS</option><option value="MX__ASOS">[MX__ASOS] Mexico ASOS</option><option value="MX_BJ_DCP">[MX_BJ_DCP] Mexico BJ DCP</option><option value="MX_BR_DCP">[MX_BR_DCP] Mexico BR DCP</option><option value="MX_CM_DCP">[MX_CM_DCP] Mexico Campeche DCP</option><option value="MX_CH_DCP">[MX_CH_DCP] Mexico CH DCP</option><option value="MX_CP_DCP">[MX_CP_DCP] Mexico Chiapas DCP</option><option value="MX_CI_DCP">[MX_CI_DCP] Mexico Chihuahua DCP</option><option value="MX_CL_DCP">[MX_CL_DCP] Mexico CL DCP</option><option value="MX_DR_DCP">[MX_DR_DCP] Mexico DR DCP</option><option value="MX_DF_DCP">[MX_DF_DCP] Mexico Federal District DCP</option><option value="MX_GJ_DCP">[MX_GJ_DCP] Mexico GJ DCP</option><option value="MX_GR_DCP">[MX_GR_DCP] Mexico GR DCP</option><option value="MX_HD_DCP">[MX_HD_DCP] Mexico HD DCP</option><option value="MX_JL_DCP">[MX_JL_DCP] Mexico JL DCP</option><option value="MX_MC_DCP">[MX_MC_DCP] Mexico MC DCP</option><option value="MX_NR_DCP">[MX_NR_DCP] Mexico Morelos DCP</option><option value="MX_MR_DCP">[MX_MR_DCP] Mexico MR DCP</option><option value="MX_MX_DCP">[MX_MX_DCP] Mexico MX DCP</option><option value="MX_NL_DCP">[MX_NL_DCP] Mexico NL DCP</option><option value="MX_OX_DCP">[MX_OX_DCP] Mexico OX DCP</option><option value="MX_PB_DCP">[MX_PB_DCP] Mexico PB DCP</option><option value="MX_QO_DCP">[MX_QO_DCP] Mexico QO DCP</option><option value="MX_QR_DCP">[MX_QR_DCP] Mexico Quintana Roo DCP</option><option value="MX_SL_DCP">[MX_SL_DCP] Mexico San Luis Potosi DCP</option><option value="MX_SN_DCP">[MX_SN_DCP] Mexico SN DCP</option><option value="MX_SO_DCP">[MX_SO_DCP] Mexico SO DCP</option><option value="MX_TL_DCP">[MX_TL_DCP] Mexico Tiaxcala DCP</option><option value="MX_TP_DCP">[MX_TP_DCP] Mexico TP DCP</option><option value="MX_VC_DCP">[MX_VC_DCP] Mexico Veracruz DCP</option><option value="MX_YC_DCP">[MX_YC_DCP] Mexico Yucatan DCP</option><option value="MX_ZC_DCP">[MX_ZC_DCP] Mexico Zacatecas DCP</option><option value="MI_ASOS">[MI_ASOS] Michigan ASOS</option><option value="MI_COCORAHS">[MI_COCORAHS] Michigan CoCoRaHS</option><option value="MI_COOP">[MI_COOP] Michigan COOP</option><option value="MI_DCP">[MI_DCP] Michigan DCP</option><option value="MICLIMATE">[MICLIMATE] Michigan Long Term Climate Sites</option><option value="MI_RWIS">[MI_RWIS] Michigan RWIS</option><option value="MN_ASOS">[MN_ASOS] Minnesota ASOS</option><option value="MN_COCORAHS">[MN_COCORAHS] Minnesota CoCoRaHS</option><option value="MN_COOP">[MN_COOP] Minnesota COOP</option><option value="MN_DCP">[MN_DCP] Minnesota DCP</option><option value="MNCLIMATE">[MNCLIMATE] Minnesota Long Term Climate Sites</option><option value="MN_RWIS">[MN_RWIS] Minnesota RWIS</option><option value="MS_ASOS">[MS_ASOS] Mississippi ASOS</option><option value="MS_COCORAHS">[MS_COCORAHS] Mississippi CoCoRaHS</option><option value="MS_COOP">[MS_COOP] Mississippi COOP</option><option value="MS_DCP">[MS_DCP] Mississippi DCP</option><option value="MSCLIMATE">[MSCLIMATE] Mississippi Long Term Climate Sites</option><option value="MO_ASOS">[MO_ASOS] Missouri ASOS</option><option value="MO_COCORAHS">[MO_COCORAHS] Missouri CoCoRaHS</option><option value="MO_COOP">[MO_COOP] Missouri COOP</option><option value="MO_DCP">[MO_DCP] Missouri DCP</option><option value="MOCLIMATE">[MOCLIMATE] Missouri Long Term Climate Sites</option><option value="MO_RWIS">[MO_RWIS] Missouri RWIS</option><option value="MD__ASOS">[MD__ASOS] Moldova ASOS</option><option value="MN__ASOS">[MN__ASOS] Mongolia ASOS</option><option value="MT_ASOS">[MT_ASOS] Montana ASOS</option><option value="MT_COCORAHS">[MT_COCORAHS] Montana CoCoRaHS</option><option value="MT_COOP">[MT_COOP] Montana COOP</option><option value="MT_DCP">[MT_DCP] Montana DCP</option><option value="MTCLIMATE">[MTCLIMATE] Montana Long Term Climate Sites</option><option value="MT_RWIS">[MT_RWIS] Montana RWIS</option><option value="MA__ASOS">[MA__ASOS] Morocco ASOS</option><option value="MZ__ASOS">[MZ__ASOS] Mozambique ASOS</option><option value="MM__ASOS">[MM__ASOS] Myanmar ASOS</option><option value="NA__ASOS">[NA__ASOS] Namibia ASOS</option><option value="NSTLFLUX">[NSTLFLUX] National Laboratory for Ag and Environment Flux Stations</option><option value="NE_ASOS">[NE_ASOS] Nebraska ASOS</option><option value="NE_COCORAHS">[NE_COCORAHS] Nebraska CoCoRaHS</option><option value="NE_COOP">[NE_COOP] Nebraska COOP</option><option value="NE_DCP">[NE_DCP] Nebraska DCP</option><option value="NECLIMATE">[NECLIMATE] Nebraska Long Term Climate Sites</option><option value="NE_RWIS">[NE_RWIS] Nebraska RWIS</option><option value="NP__ASOS">[NP__ASOS] Nepal ASOS</option><option value="AN__ASOS">[AN__ASOS] Netherlands Antilles ASOS</option><option value="NL__ASOS">[NL__ASOS] Netherlands ASOS</option><option value="NV_ASOS">[NV_ASOS] Nevada ASOS</option><option value="NV_COCORAHS">[NV_COCORAHS] Nevada CoCoRaHS</option><option value="NV_COOP">[NV_COOP] Nevada COOP</option><option value="NV_DCP">[NV_DCP] Nevada DCP</option><option value="NVCLIMATE">[NVCLIMATE] Nevada Long Term Climate Sites</option><option value="NV_RWIS">[NV_RWIS] Nevada RWIS</option><option value="CA_NB_ASOS">[CA_NB_ASOS] New Brunswick CA ASOS</option><option value="NC__ASOS">[NC__ASOS] New Caledonia ASOS</option><option value="CA_NF_ASOS">[CA_NF_ASOS] Newfoundland CA ASOS</option><option value="NH_ASOS">[NH_ASOS] New Hampshire ASOS</option><option value="NH_COCORAHS">[NH_COCORAHS] New Hampshire CoCoRaHS</option><option value="NH_COOP">[NH_COOP] New Hampshire COOP</option><option value="NH_DCP">[NH_DCP] New Hampshire DCP</option><option value="NHCLIMATE">[NHCLIMATE] New Hampshire Long Term Climate Sites</option><option value="NH_RWIS">[NH_RWIS] New Hampshire RWIS</option><option value="NJ_ASOS">[NJ_ASOS] New Jersey ASOS</option><option value="NJ_COCORAHS">[NJ_COCORAHS] New Jersey CoCoRaHS</option><option value="NJ_COOP">[NJ_COOP] New Jersey COOP</option><option value="NJ_DCP">[NJ_DCP] New Jersey DCP</option><option value="NJCLIMATE">[NJCLIMATE] New Jersey Long Term Climate Sites</option><option value="NJ_RWIS">[NJ_RWIS] New Jersey RWIS</option><option value="NM_ASOS">[NM_ASOS] New Mexico ASOS</option><option value="NM_COCORAHS">[NM_COCORAHS] New Mexico CoCoRaHS</option><option value="NM_COOP">[NM_COOP] New Mexico COOP</option><option value="NM_DCP">[NM_DCP] New Mexico DCP</option><option value="NMCLIMATE">[NMCLIMATE] New Mexico Long Term Climate Sites</option><option value="NM_RWIS">[NM_RWIS] New Mexico RWIS</option><option value="NY_ASOS">[NY_ASOS] New York ASOS</option><option value="NY_COCORAHS">[NY_COCORAHS] New York CoCoRaHS</option><option value="NY_COOP">[NY_COOP] New York COOP</option><option value="NY_DCP">[NY_DCP] New York DCP</option><option value="NYCLIMATE">[NYCLIMATE] New York Long Term Climate Sites</option><option value="NY_RWIS">[NY_RWIS] New York RWIS</option><option value="NF__ASOS">[NF__ASOS] New Zealand ASOS</option><option value="NI__ASOS">[NI__ASOS] Nicaragua ASOS</option><option value="NI__DCP">[NI__DCP] Nicaraqua DCP</option><option value="NE__ASOS">[NE__ASOS] Niger ASOS</option><option value="NG__ASOS">[NG__ASOS] Nigeria ASOS</option><option value="NC_ASOS">[NC_ASOS] North Carolina ASOS</option><option value="NC_COCORAHS">[NC_COCORAHS] North Carolina CoCoRaHS</option><option value="NC_COOP">[NC_COOP] North Carolina COOP</option><option value="NC_DCP">[NC_DCP] North Carolina DCP</option><option value="NCCLIMATE">[NCCLIMATE] North Carolina Long Term Climate Sites</option><option value="ND_ASOS">[ND_ASOS] North Dakota ASOS</option><option value="ND_COCORAHS">[ND_COCORAHS] North Dakota CoCoRaHS</option><option value="ND_COOP">[ND_COOP] North Dakota COOP</option><option value="ND_DCP">[ND_DCP] North Dakota DCP</option><option value="NDCLIMATE">[NDCLIMATE] North Dakota Long Term Climate Sites</option><option value="ND_RWIS">[ND_RWIS] North Dakota RWIS</option><option value="MP__ASOS">[MP__ASOS] Northern Mariana Islands ASOS</option><option value="KP__ASOS">[KP__ASOS] North Korea</option><option value="CA_NT_ASOS">[CA_NT_ASOS] Northwest Territories CA ASOS</option><option value="NO__ASOS">[NO__ASOS] Norway ASOS</option><option value="CA_NS_ASOS">[CA_NS_ASOS] Nova Scotia CA ASOS</option><option value="CA_NU_ASOS">[CA_NU_ASOS] Nunavut Canada ASOS</option><option value="NEXRAD">[NEXRAD] NWS NEXRAD WSR88D</option><option value="WSO">[WSO] NWS Service Offices (not WFO)</option><option value="WFO">[WFO] NWS Weather Forecast Office</option><option value="OH_ASOS">[OH_ASOS] Ohio ASOS</option><option value="OH_COCORAHS">[OH_COCORAHS] Ohio CoCoRaHS</option><option value="OH_COOP">[OH_COOP] Ohio COOP</option><option value="OH_DCP">[OH_DCP] Ohio DCP</option><option value="OHCLIMATE">[OHCLIMATE] Ohio Long Term Climate Sites</option><option value="OH_RWIS">[OH_RWIS] Ohio RWIS</option><option value="OK_ASOS">[OK_ASOS] Oklahoma ASOS</option><option value="OK_COCORAHS">[OK_COCORAHS] Oklahoma CoCoRaHS</option><option value="OK_COOP">[OK_COOP] Oklahoma COOP</option><option value="OK_DCP">[OK_DCP] Oklahoma DCP</option><option value="OKCLIMATE">[OKCLIMATE] Oklahoma Long Term Climate Sites</option><option value="OM__ASOS">[OM__ASOS] Oman ASOS</option><option value="CA_ON_ASOS">[CA_ON_ASOS] Ontario CA ASOS</option><option value="CA_ON_DCP">[CA_ON_DCP] Ontario CA DCP</option><option value="OR_ASOS">[OR_ASOS] Oregon ASOS</option><option value="OR_COCORAHS">[OR_COCORAHS] Oregon CoCoRaHS</option><option value="OR_COOP">[OR_COOP] Oregon COOP</option><option value="OR_DCP">[OR_DCP] Oregon DCP</option><option value="ORCLIMATE">[ORCLIMATE] Oregon Long Term Climate Sites</option><option value="OR_RWIS">[OR_RWIS] Oregon RWIS</option><option value="OT">[OT] Other / Misc</option><option value="P1_COOP">[P1_COOP] P1 COOP</option><option value="P1_DCP">[P1_DCP] P1 DCP</option><option value="P2_COOP">[P2_COOP] P2 COOP</option><option value="P2_DCP">[P2_DCP] P2 DCP</option><option value="P3_DCP">[P3_DCP] P3 DCP</option><option value="P4_COOP">[P4_COOP] P4 COOP</option><option value="P4_DCP">[P4_DCP] P4 DCP</option><option value="PK__ASOS">[PK__ASOS] Pakistan ASOS</option><option value="PA__ASOS">[PA__ASOS] Panama ASOS</option><option value="PG__ASOS">[PG__ASOS] Papua New Guinea ASOS</option><option value="PY__ASOS">[PY__ASOS] Paraguay ASOS</option><option value="PA_ASOS">[PA_ASOS] Pennsylvania ASOS</option><option value="PA_COCORAHS">[PA_COCORAHS] Pennsylvania CoCoRaHS</option><option value="PA_COOP">[PA_COOP] Pennsylvania COOP</option><option value="PA_DCP">[PA_DCP] Pennsylvania DCP</option><option value="PACLIMATE">[PACLIMATE] Pennsylvania Long Term Climate Sites</option><option value="PA_RWIS">[PA_RWIS] Pennsylvania RWIS</option><option value="PE__ASOS">[PE__ASOS] Peru ASOS</option><option value="PH__ASOS">[PH__ASOS] Philippines ASOS</option><option value="PL__ASOS">[PL__ASOS] Poland ASOS</option><option value="PT__ASOS">[PT__ASOS] Portugal ASOS</option><option value="CA_PE_ASOS">[CA_PE_ASOS] Prince Edward Island Canada ASOS</option><option value="PR_ASOS">[PR_ASOS] Puerto Rico ASOS</option><option value="PR_COCORAHS">[PR_COCORAHS] Puerto Rico CoCoRaHS</option><option value="PR_COOP">[PR_COOP] Puerto Rico COOP</option><option value="PR_DCP">[PR_DCP] Puerto Rico DCP</option><option value="PRCLIMATE">[PRCLIMATE] Puerto Rico Long Term Climate</option><option value="QA__ASOS">[QA__ASOS] Qatar ASOS</option><option value="CA_QC_ASOS">[CA_QC_ASOS] Quebec CA ASOS</option><option value="RAOB">[RAOB] RAOB / Sounding Upper Air Sites</option><option value="RI_ASOS">[RI_ASOS] Rhode Island ASOS</option><option value="RI_COCORAHS">[RI_COCORAHS] Rhode Island CoCoRaHS</option><option value="RI_COOP">[RI_COOP] Rhode Island COOP</option><option value="RI_DCP">[RI_DCP] Rhode Island DCP</option><option value="RICLIMATE">[RICLIMATE] Rhode Island Long Term Climate Sites</option><option value="RO__ASOS">[RO__ASOS] Romania ASOS</option><option value="RU__ASOS">[RU__ASOS] Russian Federation ASOS</option><option value="RW__ASOS">[RW__ASOS] Rwanda ASOS</option><option value="SH__ASOS">[SH__ASOS] Saint Helena ASOS</option><option value="KN__ASOS">[KN__ASOS] Saint Kitts and Nevis ASOS</option><option value="LC__ASOS">[LC__ASOS] Saint Lucia ASOS</option><option value="VC__ASOS">[VC__ASOS] Saint Vincent and the Grenadines ASOS</option><option value="WS__ASOS">[WS__ASOS] Samoa ASOS</option><option value="ST__ASOS">[ST__ASOS] Sao Tome and Principe ASOS</option><option value="CA_SK_ASOS">[CA_SK_ASOS] Saskatchewan CA ASOS</option><option value="SA__ASOS">[SA__ASOS] Saudi Arabia ASOS</option><option value="SN__ASOS">[SN__ASOS] Senegal ASOS</option><option value="RS__ASOS">[RS__ASOS] Serbia and Montenegro ASOS</option><option value="SC__ASOS">[SC__ASOS] Seychelles ASOS</option><option value="SL__ASOS">[SL__ASOS] Sierra Leone ASOS</option><option value="SG__ASOS">[SG__ASOS] Singapore ASOS</option><option value="SK__ASOS">[SK__ASOS] Slovakia ASOS</option><option value="SI__ASOS">[SI__ASOS] Slovenia ASOS</option><option value="SCAN">[SCAN] Soil Climate Analysis Network</option><option value="SB__ASOS">[SB__ASOS] Solomon Islands ASOS</option><option value="SO__ASOS">[SO__ASOS] Somalia ASOS</option><option value="ZA__ASOS">[ZA__ASOS] South Africa ASOS</option><option value="SC_ASOS">[SC_ASOS] South Carolina ASOS</option><option value="SC_COCORAHS">[SC_COCORAHS] South Carolina CoCoRaHS</option><option value="SC_COOP">[SC_COOP] South Carolina COOP</option><option value="SC_DCP">[SC_DCP] South Carolina DCP</option><option value="SCCLIMATE">[SCCLIMATE] South Carolina Long Term Climate Sites</option><option value="SC_RWIS">[SC_RWIS] South Carolina RWIS</option><option value="SD_ASOS">[SD_ASOS] South Dakota ASOS</option><option value="SD_COCORAHS">[SD_COCORAHS] South Dakota CoCoRaHS</option><option value="SD_COOP">[SD_COOP] South Dakota COOP</option><option value="SD_DCP">[SD_DCP] South Dakota DCP</option><option value="SDCLIMATE">[SDCLIMATE] South Dakota Long Term Climate Sites</option><option value="SD_RWIS">[SD_RWIS] South Dakota RWIS</option><option value="KR__ASOS">[KR__ASOS] South Korea ASOS</option><option value="ES__ASOS">[ES__ASOS] Spain ASOS</option><option value="LK__ASOS">[LK__ASOS] Sri Lanka ASOS</option><option value="SD__ASOS">[SD__ASOS] Sudan ASOS</option><option value="SR__ASOS">[SR__ASOS] Suriname ASOS</option><option value="SE__ASOS">[SE__ASOS] Sweden ASOS</option><option value="CH__ASOS">[CH__ASOS] Switzerland ASOS</option><option value="SY__ASOS">[SY__ASOS] Syria ASOS</option><option value="TW__ASOS">[TW__ASOS] Taiwan ASOS</option><option value="TJ__ASOS">[TJ__ASOS] Tajikistan ASOS</option><option value="TZ__ASOS">[TZ__ASOS] Tanzania ASOS</option><option value="TN_ASOS">[TN_ASOS] Tennessee ASOS</option><option value="TN_COCORAHS">[TN_COCORAHS] Tennessee CoCoRaHS</option><option value="TN_COOP">[TN_COOP] Tennessee COOP</option><option value="TN_DCP">[TN_DCP] Tennessee DCP</option><option value="TNCLIMATE">[TNCLIMATE] Tennessee Long Term Climate Sites</option><option value="TN_RWIS">[TN_RWIS] Tennessee RWIS</option><option value="TX_ASOS">[TX_ASOS] Texas ASOS</option><option value="TX_COCORAHS">[TX_COCORAHS] Texas CoCoRaHS</option><option value="TX_COOP">[TX_COOP] Texas COOP</option><option value="TX_DCP">[TX_DCP] Texas DCP</option><option value="TXCLIMATE">[TXCLIMATE] Texas Long Term Climate Sites</option><option value="TH__ASOS">[TH__ASOS] Thailand ASOS</option><option value="TG__ASOS">[TG__ASOS] Togo ASOS</option><option value="TO__ASOS">[TO__ASOS] Tonga ASOS</option><option value="TT__ASOS">[TT__ASOS] Trinidad and Tobago ASOS</option><option value="TN__ASOS">[TN__ASOS] Tunisia ASOS</option><option value="TR__ASOS">[TR__ASOS] Turkey ASOS</option><option value="TM__ASOS">[TM__ASOS] Turkmenistan ASOS</option><option value="TC__ASOS">[TC__ASOS] Turks and Caicos Islands</option><option value="UG__ASOS">[UG__ASOS] Uganda ASOS</option><option value="UA__ASOS">[UA__ASOS] Ukraine ASOS</option><option value="AE__ASOS">[AE__ASOS] United Arab Emirates ASOS</option><option value="UN__ASOS">[UN__ASOS] Unknown / Classified Military ASOS</option><option value="UY__ASOS">[UY__ASOS] Uruguay ASOS</option><option value="USCRN">[USCRN] US Climate Reference Network (USCRN)</option><option value="UT_ASOS">[UT_ASOS] Utah ASOS</option><option value="UT_COCORAHS">[UT_COCORAHS] Utah CoCoRaHS</option><option value="UT_COOP">[UT_COOP] Utah COOP</option><option value="UT_DCP">[UT_DCP] Utah DCP</option><option value="UTCLIMATE">[UTCLIMATE] Utah Long Term Climate Sites</option><option value="UT_RWIS">[UT_RWIS] Utah RWIS</option><option value="UZ__ASOS">[UZ__ASOS] Uzbekistan ASOS</option><option value="VU__ASOS">[VU__ASOS] Vanuatu ASOS</option><option value="VE__ASOS">[VE__ASOS] Venezuela ASOS</option><option value="VT_ASOS">[VT_ASOS] Vermont ASOS</option><option value="VT_COCORAHS">[VT_COCORAHS] Vermont CoCoRaHS</option><option value="VT_COOP">[VT_COOP] Vermont COOP</option><option value="VT_DCP">[VT_DCP] Vermont DCP</option><option value="VTCLIMATE">[VTCLIMATE] Vermont Long Term Climate Sites</option><option value="VT_RWIS">[VT_RWIS] Vermont RWIS</option><option value="VTWAC">[VTWAC] Vermont Weather Analytics Center</option><option value="VN__ASOS">[VN__ASOS] Viet Nam ASOS</option><option value="VA_ASOS">[VA_ASOS] Virginia ASOS</option><option value="VA_COCORAHS">[VA_COCORAHS] Virginia CoCoRaHS</option><option value="VA_COOP">[VA_COOP] Virginia COOP</option><option value="VA_DCP">[VA_DCP] Virginia DCP</option><option value="VACLIMATE">[VACLIMATE] Virginia Long Term Climate Sites</option><option value="VA_RWIS">[VA_RWIS] Virginia RWIS</option><option value="VI_ASOS">[VI_ASOS] Virgin Islands ASOS</option><option value="VI_COCORAHS">[VI_COCORAHS] Virgin Islands CoCoRaHS</option><option value="VI_COOP">[VI_COOP] Virgin Islands COOP</option><option value="VI_DCP">[VI_DCP] Virgin Islands DCP</option><option value="VICLIMATE">[VICLIMATE] Virgin Islands Long Term Climate</option><option value="WA_ASOS">[WA_ASOS] Washington ASOS</option><option value="WA_COCORAHS">[WA_COCORAHS] Washington CoCoRaHS</option><option value="WA_COOP">[WA_COOP] Washington COOP</option><option value="WA_DCP">[WA_DCP] Washington DCP</option><option value="WACLIMATE">[WACLIMATE] Washington Long Term Climate Sites</option><option value="WA_RWIS">[WA_RWIS] Washington RWIS</option><option value="WV_ASOS">[WV_ASOS] West Virginia ASOS</option><option value="WV_COCORAHS">[WV_COCORAHS] West Virginia CoCoRaHS</option><option value="WV_COOP">[WV_COOP] West Virginia COOP</option><option value="WV_DCP">[WV_DCP] West Virginia DCP</option><option value="WVCLIMATE">[WVCLIMATE] West Virginia Long Term Climate Sites</option><option value="WV_RWIS">[WV_RWIS] West Virginia RWIS</option><option value="WI_ASOS">[WI_ASOS] Wisconsin ASOS</option><option value="WI_COCORAHS">[WI_COCORAHS] Wisconsin CoCoRaHS</option><option value="WI_COOP">[WI_COOP] Wisconsin COOP</option><option value="WI_DCP">[WI_DCP] Wisconsin DCP</option><option value="WICLIMATE">[WICLIMATE] Wisconsin Long Term Climate Sites</option><option value="WI_RWIS">[WI_RWIS] Wisconsin RWIS</option><option value="WMO_BUFR_SRF">[WMO_BUFR_SRF] WMO Surface Stations via BUFR</option><option value="WY_ASOS">[WY_ASOS] Wyoming ASOS</option><option value="WY_COCORAHS">[WY_COCORAHS] Wyoming CoCoRaHS</option><option value="WY_COOP">[WY_COOP] Wyoming COOP</option><option value="WY_DCP">[WY_DCP] Wyoming DCP</option><option value="WYCLIMATE">[WYCLIMATE] Wyoming Long Term Climate Sites</option><option value="WY_RWIS">[WY_RWIS] Wyoming RWIS</option><option value="YE__ASOS">[YE__ASOS] Yemen ASOS</option><option value="CA_YT_ASOS">[CA_YT_ASOS] Yukon Canada ASOS</option><option value="ZM__ASOS">[ZM__ASOS] Zambia ASOS</option><option value="ZW__ASOS">[ZW__ASOS] Zimbabwe ASOS</option></select>
+</div>
+<div class="col-md-6">
+<label for="format" class="form-label"><strong>Select Format:</strong></label>
+<select name="format"><option value="html" selected>HTML Table</option><option value="csv">Comma Delimited</option><option value="shapefile">ESRI Shapefile</option><option value="gempak">GEMPAK Station Table</option><option value="awips">AWIPS Station Table</option><option value="madis">MADIS Station Table</option></select>
+</div>
+</div>
+
+<div class="form-check mb-3">
+<input class="form-check-input" type="checkbox" name="nohtml" id="nohtml">
+<label class="form-check-label" for="nohtml">Just Table, no HTML</label>
+</div>
+
+<div class="mb-3">
+<input type="submit" value="Create Table" class="btn btn-primary">
+</div>
+
+</form>
+</div>
+</div>
+
+<div class="table-responsive"><table class="table table-striped">
+<caption><strong>EG__ASOS Network</strong></caption>
+<thead class="table-dark sticky-top">
+<tr>
+<th>ID</th><th>Station Name</th><th>Latitude<sup>1</sup></th>
+<th>Longitude<sup>1</sup></th><th>Elevation [m]</th>
+<th>Archive Begins</th><th>Archive Ends</th><th>IEM Network</th>
+<th>Attributes</th>
+</tr>
+</thead><tr>
+
+              <td><a href="site.php?station=HEAL&amp;network=EG__ASOS">HEAL</a></td>
+              <td>Dabaa City</td>
+              <td>30.9245</td>
+              <td>28.4614</td>
+              <td>44.170467</td>
+              <td>Jun 25, 2016</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEAM&amp;network=EG__ASOS">HEAM</a></td>
+              <td>Menia</td>
+              <td>28.1168</td>
+              <td>30.7488</td>
+              <td>46.420345</td>
+              <td>Oct 11, 2003</td>
+              <td>Oct 24, 2011</td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br />GHCNH_ID=EGI0000HEAM<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEAR&amp;network=EG__ASOS">HEAR</a></td>
+              <td>El Arish</td>
+              <td>31.0733</td>
+              <td>33.8358</td>
+              <td>32</td>
+              <td>Feb 01, 2007</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEAT&amp;network=EG__ASOS">HEAT</a></td>
+              <td>Asyut</td>
+              <td>27.0381</td>
+              <td>31.0119</td>
+              <td>70</td>
+              <td>Feb 01, 2007</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEAX&amp;network=EG__ASOS">HEAX</a></td>
+              <td>Alexandria</td>
+              <td>31.1817</td>
+              <td>29.9464</td>
+              <td>7</td>
+              <td>Dec 31, 2002</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEBA&amp;network=EG__ASOS">HEBA</a></td>
+              <td>Alexandria</td>
+              <td>30.9177</td>
+              <td>29.6964</td>
+              <td>54</td>
+              <td>Dec 31, 2002</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEBL&amp;network=EG__ASOS">HEBL</a></td>
+              <td>Abu Simbel</td>
+              <td>22.3758</td>
+              <td>31.6117</td>
+              <td>188</td>
+              <td>Feb 01, 2007</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HECA&amp;network=EG__ASOS">HECA</a></td>
+              <td>Cairo</td>
+              <td>30.1114</td>
+              <td>31.4139</td>
+              <td>74</td>
+              <td>Dec 31, 1972</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>HAS_PHOUR=1<br />METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HECP&amp;network=EG__ASOS">HECP</a></td>
+              <td>Cairo - Capitol Intl</td>
+              <td>30.0644</td>
+              <td>31.8376</td>
+              <td>238.65073</td>
+              <td>Jul 15, 2019</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br />GHCNH_ID=EGI0000HECP<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEDF&amp;network=EG__ASOS">HEDF</a></td>
+              <td>Unknown</td>
+              <td>27.5229</td>
+              <td>31.6846</td>
+              <td>389.89963</td>
+              <td>Apr 22, 2009</td>
+              <td>Jul 21, 2024</td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br />GHCNH_ID=EGI0000HEDF<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEGN&amp;network=EG__ASOS">HEGN</a></td>
+              <td>Hurghada</td>
+              <td>27.1786</td>
+              <td>33.8008</td>
+              <td>14</td>
+              <td>Dec 31, 2002</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br />GHCNH_ID=EGI0000HEGN<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEIS&amp;network=EG__ASOS">HEIS</a></td>
+              <td>ISMAILIA</td>
+              <td>30.5833</td>
+              <td>32.25</td>
+              <td>3</td>
+              <td>Feb 01, 2007</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HELX&amp;network=EG__ASOS">HELX</a></td>
+              <td>Luxor</td>
+              <td>25.6708</td>
+              <td>32.7064</td>
+              <td>88</td>
+              <td>Jan 01, 1936</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>GHCNH_ID=EGI0000HELX<br />METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEMA&amp;network=EG__ASOS">HEMA</a></td>
+              <td>Marsa Alam</td>
+              <td>25.5571</td>
+              <td>34.5837</td>
+              <td>77</td>
+              <td>Mar 12, 2003</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>GHCNH_ID=EGI0000HEMA<br />METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEMM&amp;network=EG__ASOS">HEMM</a></td>
+              <td>Mersa-matruh</td>
+              <td>31.3253</td>
+              <td>27.2217</td>
+              <td>30</td>
+              <td>Dec 31, 2002</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br />GHCNH_ID=EGI0000HEMM<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEOC&amp;network=EG__ASOS">HEOC</a></td>
+              <td>Sixth of October City</td>
+              <td>29.8121</td>
+              <td>30.8233</td>
+              <td>234</td>
+              <td>Feb 08, 2022</td>
+              <td>May 10, 2024</td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br />GHCNH_ID=EGI0000HEOC<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEOW&amp;network=EG__ASOS">HEOW</a></td>
+              <td>Sharq Al-Owainat</td>
+              <td>22.5833</td>
+              <td>28.7161</td>
+              <td>258.83002</td>
+              <td>Jun 11, 2017</td>
+              <td>Jan 14, 2021</td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HEPS&amp;network=EG__ASOS">HEPS</a></td>
+              <td>Port Said</td>
+              <td>31.267</td>
+              <td>32.299</td>
+              <td>6</td>
+              <td>Dec 31, 2002</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>GHCNH_ID=EGI0000HEPS<br />METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HERT&amp;network=EG__ASOS">HERT</a></td>
+              <td>Unknown</td>
+              <td>26.3</td>
+              <td>31.5</td>
+              <td>355</td>
+              <td>Mar 06, 2023</td>
+              <td>Jul 15, 2023</td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HESC&amp;network=EG__ASOS">HESC</a></td>
+              <td>St. Catherine</td>
+              <td>28.6853</td>
+              <td>34.0625</td>
+              <td>1332</td>
+              <td>Feb 10, 2009</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br />GHCNH_ID=EGI0000HESC<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HESG&amp;network=EG__ASOS">HESG</a></td>
+              <td>Suhag</td>
+              <td>26.3428</td>
+              <td>31.7428</td>
+              <td>94.76426</td>
+              <td>May 02, 2013</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br />GHCNH_ID=EGI0000HESG<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HESH&amp;network=EG__ASOS">HESH</a></td>
+              <td>Sharm El Sheikh</td>
+              <td>27.9773</td>
+              <td>34.395</td>
+              <td>50</td>
+              <td>Sep 25, 2003</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>GHCNH_ID=EGI0000HESH<br />METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HESN&amp;network=EG__ASOS">HESN</a></td>
+              <td>Aswan</td>
+              <td>23.9644</td>
+              <td>32.82</td>
+              <td>194</td>
+              <td>Dec 31, 2002</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HESW&amp;network=EG__ASOS">HESW</a></td>
+              <td>Siwa Oasis</td>
+              <td>25.507</td>
+              <td>29.346</td>
+              <td>126</td>
+              <td>Sep 16, 2019</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br />GHCNH_ID=EGI0000HESW<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HESX&amp;network=EG__ASOS">HESX</a></td>
+              <td>Sphinx</td>
+              <td>30.1097</td>
+              <td>30.8944</td>
+              <td>150</td>
+              <td>Mar 18, 2023</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HETB&amp;network=EG__ASOS">HETB</a></td>
+              <td>Taba</td>
+              <td>29.5878</td>
+              <td>34.7781</td>
+              <td>750</td>
+              <td>Jul 09, 1999</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br />GHCNH_ID=EGI0000HETB<br /></td>
+              </tr><tr>
+
+              <td><a href="site.php?station=HETR&amp;network=EG__ASOS">HETR</a></td>
+              <td>El-tor</td>
+              <td>28.2089</td>
+              <td>33.6456</td>
+              <td>35</td>
+              <td>Apr 22, 2009</td>
+              <td></td>
+              <td><a href="locate.php?network=EG__ASOS">EG__ASOS</a></td>
+              <td>METAR_RESET_MINUTE=0<br /></td>
+              </tr></table></div>
+
+<div class="card">
+<div class="card-header">
+<h3 class="mb-0">Notes</h3>
+</div>
+<div class="card-body">
+<ol>
+<li>Latitude and Longitude values are in decimal degrees.</li>
+<li>Elevation is expressed in meters above sea level.</li>
+</ol>
+</div>
+</div></div><!--/.container-->
+</main>
+<footer>
+    <div class="container" id="iem-footer" aria-label="Site footer">
+        <div class="row">
+
+            <!-- footer-associates -->
+            <section class="footer-associates col-sm-12 col-md-3">
+                <ul>
+                    <li><a href="https://iastate.edu"><img src="/vendor/img/isu-stacked.svg" class="wordmark-isu" alt="Iowa State University"></a></li>
+                    <li><a href="https://www.ag.iastate.edu">College of Ag</a></li>
+                    <li><a href="https://www.agron.iastate.edu">Department of Agronomy</a></li>
+                </ul>
+            </section>
+
+            <!-- footer-contact -->
+            <section class="footer-contact col-sm-12 col-md-3" aria-labelledby="footer-contact-heading">
+                <h2 id="footer-contact-heading" class="visually-hidden">Contact</h2>
+                <address class="mb-2">
+                    <strong>Department of Agronomy</strong><br>
+                    <a href="https://maps.google.com/?q=716+Farm+House+Ln+Ames,+IA+50011">716 Farm House Ln<br>
+                    Ames, IA 50011</a>
+                </address>
+                <a href="mailto:akrherz@iastate.edu">akrherz@iastate.edu</a><br>
+            </section>
+
+            <!-- footer-social -->
+            <section class="footer-social col-sm-12 col-md-3" aria-labelledby="footer-social-heading">
+                <h2 id="footer-social-heading" class="visually-hidden">Social media</h2>
+                <ul class=" labeled">
+                <li><a href="https://www.facebook.com/IEM-157789644737/"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Facebook</a></li>
+                <li><a href="https://x.com/akrherz"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Twitter</a></li>
+                <li><a href="https://github.com/akrherz/iem"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Github</a></li>
+                <li><a href="https://youtube.com/akrherz"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> YouTube</a></li>
+                <li><a href="/rss.php"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> RSS</a></li>
+                </ul>
+            </section>
+
+            <!-- footer-legal -->
+            <section class="footer-legal col-sm-12 col-md-3" aria-labelledby="footer-legal-heading">
+                <h2 id="footer-legal-heading" class="visually-hidden">Legal</h2>
+                <p>Copyright &copy; 2001-2026<br>
+                                Iowa State University<br>
+                                of Science and Technology<br>
+                                All rights reserved.</p>
+                <ul>
+                    <li><a href="https://www.policy.iastate.edu/policy/discrimination">Non-discrimination Policy</a></li>
+                    <li><a href="https://www.policy.iastate.edu/electronicprivacy">Privacy Policy</a></li>
+                    <li><a href="https://digitalaccess.iastate.edu">Digital Access &amp; Accessibility</a></li>
+                </ul>
+            </section>
+
+        </div>
+    </div>
+</footer>
+    <script src="/vendor/bootstrap/5.3.6/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/iastate-iem.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/tom-select@2.4.3/dist/js/tom-select.complete.min.js"></script>
+<script src="/js/select2.js?v=3"></script>  </body>
+</html>

@@ -1,0 +1,94 @@
+source,step,column,rule,rows_affected,before_example,after_example
+air_quality,reject_rows,row,Invalid or unexpected station ID,0,,
+air_quality,reject_rows,row,Invalid or missing timestamp,0,,
+air_quality,reject_rows,row,Timestamp outside study period,0,,
+air_quality,datetime_conversion,time,Parse explicit format %Y-%m-%dT%H:%M as UTC,38448,,
+air_quality,reject_rows,row,Duplicate station-timestamp key,0,,
+air_quality,reject_rows,row,Invalid numeric pollutant: pm2_5,0,,
+air_quality,numeric_conversion,pm2_5,Convert column to numeric dtype,38448,,
+air_quality,reject_rows,row,Invalid numeric pollutant: pm10,0,,
+air_quality,numeric_conversion,pm10,Convert column to numeric dtype,38448,,
+air_quality,numeric_conversion,grid_latitude,Convert column to numeric dtype,38448,,
+air_quality,numeric_conversion,grid_longitude,Convert column to numeric dtype,38448,,
+air_quality,reject_rows,row,"pm2_5: Outside configured screening range [0, 1000]",0,,
+air_quality,reject_rows,row,"pm10: Outside configured screening range [0, 5000]",0,,
+air_quality,reject_rows,row,PM2.5 greater than PM10,0,,
+air_quality,missing_policy,all,Preserve missing values; no interpolation or fabricated observations,0,,
+historical_weather,reject_rows,row,Invalid or unexpected station ID,0,,
+historical_weather,reject_rows,row,Invalid or missing timestamp,0,,
+historical_weather,reject_rows,row,Timestamp outside study period,0,,
+historical_weather,datetime_conversion,time,Parse explicit format %Y-%m-%dT%H:%M as UTC,38448,,
+historical_weather,reject_rows,row,Duplicate station-timestamp key,0,,
+historical_weather,numeric_conversion,temperature_2m,Convert column to numeric dtype,38448,,
+historical_weather,numeric_conversion,relative_humidity_2m,Convert column to numeric dtype,38448,,
+historical_weather,numeric_conversion,wind_speed_10m,Convert column to numeric dtype,38448,,
+historical_weather,numeric_conversion,grid_latitude,Convert column to numeric dtype,38448,,
+historical_weather,numeric_conversion,grid_longitude,Convert column to numeric dtype,38448,,
+historical_weather,physical_range_screening,temperature_2m,"Outside configured screening range [-60, 60]",0,,NULL
+historical_weather,physical_range_screening,relative_humidity_2m,"Outside configured screening range [0, 100]",0,,NULL
+historical_weather,physical_range_screening,wind_speed_10m,"Outside configured screening range [0, 200]",0,,NULL
+historical_weather,missing_policy,all,Preserve missing values; no interpolation or fabricated observations,0,,
+airport_metar,normalize_missing,tmpf,Convert missing markers to null,31,M,NULL
+airport_metar,normalize_missing,dwpf,Convert missing markers to null,34,M,NULL
+airport_metar,normalize_missing,relh,Convert missing markers to null,34,M,NULL
+airport_metar,normalize_missing,drct,Convert missing markers to null,587,M,NULL
+airport_metar,normalize_missing,sknt,Convert missing markers to null,37,M,NULL
+airport_metar,normalize_missing,alti,Convert missing markers to null,22,M,NULL
+airport_metar,normalize_missing,mslp,Convert missing markers to null,75283,M,NULL
+airport_metar,normalize_missing,vsby,Convert missing markers to null,27,M,NULL
+airport_metar,normalize_missing,gust,Convert missing markers to null,75089,M,NULL
+airport_metar,normalize_missing,skyc1,Convert missing markers to null,38208,M,NULL
+airport_metar,normalize_missing,skyc2,Convert missing markers to null,70272,M,NULL
+airport_metar,normalize_missing,skyc3,Convert missing markers to null,75169,M,NULL
+airport_metar,normalize_missing,skyc4,Convert missing markers to null,75283,M,NULL
+airport_metar,normalize_missing,skyl1,Convert missing markers to null,52366,M,NULL
+airport_metar,normalize_missing,skyl2,Convert missing markers to null,70273,M,NULL
+airport_metar,normalize_missing,skyl3,Convert missing markers to null,75170,M,NULL
+airport_metar,normalize_missing,skyl4,Convert missing markers to null,75283,M,NULL
+airport_metar,normalize_missing,wxcodes,Convert missing markers to null,68151,M,NULL
+airport_metar,normalize_missing,ice_accretion_1hr,Convert missing markers to null,75283,M,NULL
+airport_metar,normalize_missing,ice_accretion_3hr,Convert missing markers to null,75283,M,NULL
+airport_metar,normalize_missing,ice_accretion_6hr,Convert missing markers to null,75283,M,NULL
+airport_metar,normalize_missing,peak_wind_gust,Convert missing markers to null,75283,M,NULL
+airport_metar,normalize_missing,peak_wind_drct,Convert missing markers to null,75283,M,NULL
+airport_metar,normalize_missing,peak_wind_time,Convert missing markers to null,75283,M,NULL
+airport_metar,normalize_missing,feel,Convert missing markers to null,34,M,NULL
+airport_metar,normalize_missing,snowdepth,Convert missing markers to null,75283,M,NULL
+airport_metar,reject_rows,row,Invalid or unexpected station ID,0,,
+airport_metar,reject_rows,row,Invalid or missing timestamp,0,,
+airport_metar,reject_rows,row,Timestamp outside study period,0,,
+airport_metar,datetime_conversion,valid,Parse explicit format %Y-%m-%d %H:%M as UTC,75283,,
+airport_metar,reject_rows,row,Duplicate station-timestamp key,0,,
+airport_metar,numeric_conversion,lat,Convert column to numeric dtype,75283,,
+airport_metar,numeric_conversion,lon,Convert column to numeric dtype,75283,,
+airport_metar,numeric_conversion,tmpf,Convert column to numeric dtype,75252,,
+airport_metar,numeric_conversion,dwpf,Convert column to numeric dtype,75249,,
+airport_metar,numeric_conversion,relh,Convert column to numeric dtype,75249,,
+airport_metar,numeric_conversion,drct,Convert column to numeric dtype,74696,,
+airport_metar,numeric_conversion,sknt,Convert column to numeric dtype,75246,,
+airport_metar,numeric_conversion,p01i,Convert column to numeric dtype,75283,,
+airport_metar,numeric_conversion,alti,Convert column to numeric dtype,75261,,
+airport_metar,numeric_conversion,mslp,Convert column to numeric dtype,0,,
+airport_metar,numeric_conversion,vsby,Convert column to numeric dtype,75256,,
+airport_metar,numeric_conversion,gust,Convert column to numeric dtype,194,,
+airport_metar,numeric_conversion,skyl1,Convert column to numeric dtype,22917,,
+airport_metar,numeric_conversion,skyl2,Convert column to numeric dtype,5010,,
+airport_metar,numeric_conversion,skyl3,Convert column to numeric dtype,113,,
+airport_metar,numeric_conversion,skyl4,Convert column to numeric dtype,0,,
+airport_metar,numeric_conversion,feel,Convert column to numeric dtype,75249,,
+airport_metar,physical_range_screening,sknt,"Outside configured screening range [0, 100]",5,122.0,NULL
+airport_metar,physical_range_screening,alti,"Outside configured screening range [25, 35]",5,0.3,NULL
+airport_metar,physical_range_screening,relh,"Outside configured screening range [0, 100]",0,,NULL
+airport_metar,physical_range_screening,drct,"Outside configured screening range [0, 360]",0,,NULL
+airport_metar,physical_range_screening,vsby,"Outside configured screening range [0, 100]",0,,NULL
+airport_metar,column_assessment,mslp,Entire column missing; preserved for audit,75283,,
+airport_metar,column_assessment,skyc4,Entire column missing; preserved for audit,75283,,
+airport_metar,column_assessment,skyl4,Entire column missing; preserved for audit,75283,,
+airport_metar,column_assessment,ice_accretion_1hr,Entire column missing; preserved for audit,75283,,
+airport_metar,column_assessment,ice_accretion_3hr,Entire column missing; preserved for audit,75283,,
+airport_metar,column_assessment,ice_accretion_6hr,Entire column missing; preserved for audit,75283,,
+airport_metar,column_assessment,peak_wind_gust,Entire column missing; preserved for audit,75283,,
+airport_metar,column_assessment,peak_wind_drct,Entire column missing; preserved for audit,75283,,
+airport_metar,column_assessment,peak_wind_time,Entire column missing; preserved for audit,75283,,
+airport_metar,column_assessment,snowdepth,Entire column missing; preserved for audit,75283,,
+airport_metar,missing_policy,all,Preserve missing values; no interpolation or fabricated observations,0,,

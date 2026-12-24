@@ -1,0 +1,1 @@
+air_source_time,pm2_5,pm10,station_id,air_grid_latitude,air_grid_longitude,air_raw_file,air_raw_row,timestamp_utc,timestamp_cairo,date_utc,hour_utc,local_date,local_hour,utc_offset_minutes,temperature_2m,relative_humidity_2m,wind_speed_10m,weather_grid_latitude,weather_grid_longitude,weather_raw_file,weather_raw_row,weather_match_status

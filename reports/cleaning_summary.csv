@@ -1,0 +1,4 @@
+source,raw_rows,clean_rows,rejected_rows,rejected_values,fully_missing_columns,remaining_missing_values
+air_quality,38448,38448,0,0,0,0
+historical_weather,38448,38448,0,0,0,0
+airport_metar,75283,75283,0,10,10,1278344

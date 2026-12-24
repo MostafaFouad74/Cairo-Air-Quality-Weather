@@ -1,0 +1,4 @@
+source,rows,columns,exact_duplicate_rows,duplicate_keys,total_missing_values
+air_quality,38448,6,0,0,0
+historical_weather,38448,7,0,0,0
+airport_metar,75283,32,0,0,1278334

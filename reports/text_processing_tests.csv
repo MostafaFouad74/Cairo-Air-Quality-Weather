@@ -1,0 +1,8 @@
+input,expected,actual,passed
+HECA 011200Z CAVOK,False,False,True
+HECA 011200Z 4000 DU,True,True,True
+HECA 011200Z 3000 BLSA,True,True,True
+HECA 011200Z 5000 HZ,True,True,True
+HECA 011200Z 2000 DS,True,True,True
+HECA 011200Z 9999 RA,False,False,True
+HECA 011200Z CAVOK TEMPO 3000 SA,False,False,True

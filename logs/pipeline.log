@@ -1,0 +1,382 @@
+2026-12-23 23:54:30,178 UTC | INFO | Starting data ingestion.
+2026-12-23 23:54:31,792 UTC | INFO | Saved air_quality_2022-08-04_2022-09-03_20261223T235431758722Z.json | Rows: 744
+2026-12-23 23:54:32,961 UTC | INFO | Saved air_quality_2022-09-04_2022-10-04_20261223T235432935978Z.json | Rows: 744
+2026-12-23 23:54:34,126 UTC | INFO | Saved air_quality_2022-10-05_2022-11-04_20261223T235434105405Z.json | Rows: 744
+2026-12-23 23:54:35,290 UTC | INFO | Saved air_quality_2022-11-05_2022-12-05_20261223T235435269412Z.json | Rows: 744
+2026-12-23 23:54:36,462 UTC | INFO | Saved air_quality_2022-12-06_2023-01-05_20261223T235436433865Z.json | Rows: 744
+2026-12-23 23:54:37,634 UTC | INFO | Saved air_quality_2023-01-06_2023-02-05_20261223T235437606594Z.json | Rows: 744
+2026-12-23 23:54:38,804 UTC | INFO | Saved air_quality_2023-02-06_2023-03-08_20261223T235438778888Z.json | Rows: 744
+2026-12-23 23:54:39,988 UTC | INFO | Saved air_quality_2023-03-09_2023-04-08_20261223T235439949262Z.json | Rows: 744
+2026-12-23 23:54:41,406 UTC | INFO | Saved air_quality_2023-04-09_2023-05-09_20261223T235441385953Z.json | Rows: 744
+2026-12-23 23:54:42,571 UTC | INFO | Saved air_quality_2023-05-10_2023-06-09_20261223T235442550203Z.json | Rows: 744
+2026-12-23 23:54:43,734 UTC | INFO | Saved air_quality_2023-06-10_2023-07-10_20261223T235443714909Z.json | Rows: 744
+2026-12-23 23:54:44,898 UTC | INFO | Saved air_quality_2023-07-11_2023-08-10_20261223T235444877899Z.json | Rows: 744
+2026-12-23 23:54:46,062 UTC | INFO | Saved air_quality_2023-08-11_2023-09-10_20261223T235446041303Z.json | Rows: 744
+2026-12-23 23:54:47,227 UTC | INFO | Saved air_quality_2023-09-11_2023-10-11_20261223T235447206112Z.json | Rows: 744
+2026-12-23 23:54:48,419 UTC | INFO | Saved air_quality_2023-10-12_2023-11-11_20261223T235448371478Z.json | Rows: 744
+2026-12-23 23:54:49,593 UTC | INFO | Saved air_quality_2023-11-12_2023-12-12_20261223T235449563264Z.json | Rows: 744
+2026-12-23 23:54:50,757 UTC | INFO | Saved air_quality_2023-12-13_2024-01-12_20261223T235450736701Z.json | Rows: 744
+2026-12-23 23:54:51,929 UTC | INFO | Saved air_quality_2024-01-13_2024-02-12_20261223T235451901628Z.json | Rows: 744
+2026-12-23 23:54:53,096 UTC | INFO | Saved air_quality_2024-02-13_2024-03-14_20261223T235453074635Z.json | Rows: 744
+2026-12-23 23:54:54,261 UTC | INFO | Saved air_quality_2024-03-15_2024-04-14_20261223T235454239979Z.json | Rows: 744
+2026-12-23 23:54:55,443 UTC | INFO | Saved air_quality_2024-04-15_2024-05-15_20261223T235455405860Z.json | Rows: 744
+2026-12-23 23:54:56,607 UTC | INFO | Saved air_quality_2024-05-16_2024-06-15_20261223T235456586834Z.json | Rows: 744
+2026-12-23 23:54:57,772 UTC | INFO | Saved air_quality_2024-06-16_2024-07-16_20261223T235457750550Z.json | Rows: 744
+2026-12-23 23:54:58,938 UTC | INFO | Saved air_quality_2024-07-17_2024-08-16_20261223T235458915861Z.json | Rows: 744
+2026-12-23 23:55:00,104 UTC | INFO | Saved air_quality_2024-08-17_2024-09-16_20261223T235500081007Z.json | Rows: 744
+2026-12-23 23:55:01,272 UTC | INFO | Saved air_quality_2024-09-17_2024-10-17_20261223T235501248337Z.json | Rows: 744
+2026-12-23 23:55:02,459 UTC | INFO | Saved air_quality_2024-10-18_2024-11-17_20261223T235502419035Z.json | Rows: 744
+2026-12-23 23:55:03,626 UTC | INFO | Saved air_quality_2024-11-18_2024-12-18_20261223T235503603300Z.json | Rows: 744
+2026-12-23 23:55:04,835 UTC | INFO | Saved air_quality_2024-12-19_2025-01-18_20261223T235504770385Z.json | Rows: 744
+2026-12-23 23:55:06,001 UTC | INFO | Saved air_quality_2025-01-19_2025-02-18_20261223T235505978853Z.json | Rows: 744
+2026-12-23 23:55:07,168 UTC | INFO | Saved air_quality_2025-02-19_2025-03-21_20261223T235507144615Z.json | Rows: 744
+2026-12-23 23:55:08,333 UTC | INFO | Saved air_quality_2025-03-22_2025-04-21_20261223T235508311611Z.json | Rows: 744
+2026-12-23 23:55:09,514 UTC | INFO | Saved air_quality_2025-04-22_2025-05-22_20261223T235509477171Z.json | Rows: 744
+2026-12-23 23:55:10,681 UTC | INFO | Saved air_quality_2025-05-23_2025-06-22_20261223T235510658609Z.json | Rows: 744
+2026-12-23 23:55:11,847 UTC | INFO | Saved air_quality_2025-06-23_2025-07-23_20261223T235511824796Z.json | Rows: 744
+2026-12-23 23:55:13,014 UTC | INFO | Saved air_quality_2025-07-24_2025-08-23_20261223T235512991189Z.json | Rows: 744
+2026-12-23 23:55:14,180 UTC | INFO | Saved air_quality_2025-08-24_2025-09-23_20261223T235514156731Z.json | Rows: 744
+2026-12-23 23:55:15,346 UTC | INFO | Saved air_quality_2025-09-24_2025-10-24_20261223T235515323585Z.json | Rows: 744
+2026-12-23 23:55:16,517 UTC | INFO | Saved air_quality_2025-10-25_2025-11-24_20261223T235516490720Z.json | Rows: 744
+2026-12-23 23:55:17,696 UTC | INFO | Saved air_quality_2025-11-25_2025-12-25_20261223T235517661528Z.json | Rows: 744
+2026-12-23 23:55:18,875 UTC | INFO | Saved air_quality_2025-12-26_2026-01-25_20261223T235518840322Z.json | Rows: 744
+2026-12-23 23:55:20,043 UTC | INFO | Saved air_quality_2026-01-26_2026-02-25_20261223T235520019646Z.json | Rows: 744
+2026-12-23 23:55:21,211 UTC | INFO | Saved air_quality_2026-02-26_2026-03-28_20261223T235521187636Z.json | Rows: 744
+2026-12-23 23:55:22,386 UTC | INFO | Saved air_quality_2026-03-29_2026-04-28_20261223T235522354843Z.json | Rows: 744
+2026-12-23 23:55:23,551 UTC | INFO | Saved air_quality_2026-04-29_2026-05-29_20261223T235523529801Z.json | Rows: 744
+2026-12-23 23:55:24,731 UTC | INFO | Saved air_quality_2026-05-30_2026-06-29_20261223T235524694390Z.json | Rows: 744
+2026-12-23 23:55:25,900 UTC | INFO | Saved air_quality_2026-06-30_2026-07-30_20261223T235525875840Z.json | Rows: 744
+2026-12-23 23:55:27,068 UTC | INFO | Saved air_quality_2026-07-31_2026-08-30_20261223T235527043426Z.json | Rows: 744
+2026-12-23 23:55:28,235 UTC | INFO | Saved air_quality_2026-08-31_2026-09-30_20261223T235528212556Z.json | Rows: 744
+2026-12-23 23:55:29,402 UTC | INFO | Saved air_quality_2026-10-01_2026-10-31_20261223T235529377955Z.json | Rows: 744
+2026-12-23 23:55:30,579 UTC | INFO | Saved air_quality_2026-11-01_2026-12-01_20261223T235530547291Z.json | Rows: 744
+2026-12-23 23:55:31,767 UTC | INFO | Saved air_quality_2026-12-02_2026-12-22_20261223T235531722981Z.json | Rows: 504
+2026-12-23 23:55:33,284 UTC | INFO | Saved historical_weather_2022-08-04_2022-09-03_20261223T235533259788Z.json | Rows: 744
+2026-12-23 23:55:34,435 UTC | INFO | Saved historical_weather_2022-09-04_2022-10-04_20261223T235534413878Z.json | Rows: 744
+2026-12-23 23:55:35,592 UTC | INFO | Saved historical_weather_2022-10-05_2022-11-04_20261223T235535569860Z.json | Rows: 744
+2026-12-23 23:55:36,752 UTC | INFO | Saved historical_weather_2022-11-05_2022-12-05_20261223T235536728195Z.json | Rows: 744
+2026-12-23 23:55:37,922 UTC | INFO | Saved historical_weather_2022-12-06_2023-01-05_20261223T235537897811Z.json | Rows: 744
+2026-12-23 23:55:39,112 UTC | INFO | Saved historical_weather_2023-01-06_2023-02-05_20261223T235539073665Z.json | Rows: 744
+2026-12-23 23:55:40,271 UTC | INFO | Saved historical_weather_2023-02-06_2023-03-08_20261223T235540246246Z.json | Rows: 744
+2026-12-23 23:55:41,502 UTC | INFO | Saved historical_weather_2023-03-09_2023-04-08_20261223T235541428185Z.json | Rows: 744
+2026-12-23 23:55:42,661 UTC | INFO | Saved historical_weather_2023-04-09_2023-05-09_20261223T235542632084Z.json | Rows: 744
+2026-12-23 23:55:43,817 UTC | INFO | Saved historical_weather_2023-05-10_2023-06-09_20261223T235543788039Z.json | Rows: 744
+2026-12-23 23:55:44,974 UTC | INFO | Saved historical_weather_2023-06-10_2023-07-10_20261223T235544943554Z.json | Rows: 744
+2026-12-23 23:55:46,237 UTC | INFO | Saved historical_weather_2023-07-11_2023-08-10_20261223T235546213591Z.json | Rows: 744
+2026-12-23 23:55:47,404 UTC | INFO | Saved historical_weather_2023-08-11_2023-09-10_20261223T235547363249Z.json | Rows: 744
+2026-12-23 23:55:48,560 UTC | INFO | Saved historical_weather_2023-09-11_2023-10-11_20261223T235548531495Z.json | Rows: 744
+2026-12-23 23:55:49,707 UTC | INFO | Saved historical_weather_2023-10-12_2023-11-11_20261223T235549682852Z.json | Rows: 744
+2026-12-23 23:55:50,854 UTC | INFO | Saved historical_weather_2023-11-12_2023-12-12_20261223T235550829410Z.json | Rows: 744
+2026-12-23 23:55:51,996 UTC | INFO | Saved historical_weather_2023-12-13_2024-01-12_20261223T235551974931Z.json | Rows: 744
+2026-12-23 23:55:53,147 UTC | INFO | Saved historical_weather_2024-01-13_2024-02-12_20261223T235553119211Z.json | Rows: 744
+2026-12-23 23:55:54,306 UTC | INFO | Saved historical_weather_2024-02-13_2024-03-14_20261223T235554268486Z.json | Rows: 744
+2026-12-23 23:55:55,468 UTC | INFO | Saved historical_weather_2024-03-15_2024-04-14_20261223T235555434211Z.json | Rows: 744
+2026-12-23 23:55:56,636 UTC | INFO | Saved historical_weather_2024-04-15_2024-05-15_20261223T235556603704Z.json | Rows: 744
+2026-12-23 23:55:57,791 UTC | INFO | Saved historical_weather_2024-05-16_2024-06-15_20261223T235557761697Z.json | Rows: 744
+2026-12-23 23:55:58,936 UTC | INFO | Saved historical_weather_2024-06-16_2024-07-16_20261223T235558913657Z.json | Rows: 744
+2026-12-23 23:56:00,086 UTC | INFO | Saved historical_weather_2024-07-17_2024-08-16_20261223T235600063201Z.json | Rows: 744
+2026-12-23 23:56:01,258 UTC | INFO | Saved historical_weather_2024-08-17_2024-09-16_20261223T235601218600Z.json | Rows: 744
+2026-12-23 23:56:02,404 UTC | INFO | Saved historical_weather_2024-09-17_2024-10-17_20261223T235602380172Z.json | Rows: 744
+2026-12-23 23:56:03,553 UTC | INFO | Saved historical_weather_2024-10-18_2024-11-17_20261223T235603527778Z.json | Rows: 744
+2026-12-23 23:56:04,704 UTC | INFO | Saved historical_weather_2024-11-18_2024-12-18_20261223T235604680808Z.json | Rows: 744
+2026-12-23 23:56:05,853 UTC | INFO | Saved historical_weather_2024-12-19_2025-01-18_20261223T235605827217Z.json | Rows: 744
+2026-12-23 23:56:06,999 UTC | INFO | Saved historical_weather_2025-01-19_2025-02-18_20261223T235606975190Z.json | Rows: 744
+2026-12-23 23:56:08,167 UTC | INFO | Saved historical_weather_2025-02-19_2025-03-21_20261223T235608124812Z.json | Rows: 744
+2026-12-23 23:56:09,316 UTC | INFO | Saved historical_weather_2025-03-22_2025-04-21_20261223T235609291725Z.json | Rows: 744
+2026-12-23 23:56:10,467 UTC | INFO | Saved historical_weather_2025-04-22_2025-05-22_20261223T235610443150Z.json | Rows: 744
+2026-12-23 23:56:11,614 UTC | INFO | Saved historical_weather_2025-05-23_2025-06-22_20261223T235611590691Z.json | Rows: 744
+2026-12-23 23:56:12,760 UTC | INFO | Saved historical_weather_2025-06-23_2025-07-23_20261223T235612735847Z.json | Rows: 744
+2026-12-23 23:56:13,907 UTC | INFO | Saved historical_weather_2025-07-24_2025-08-23_20261223T235613881375Z.json | Rows: 744
+2026-12-23 23:56:15,074 UTC | INFO | Saved historical_weather_2025-08-24_2025-09-23_20261223T235615029675Z.json | Rows: 744
+2026-12-23 23:56:16,274 UTC | INFO | Saved historical_weather_2025-09-24_2025-10-24_20261223T235616249670Z.json | Rows: 744
+2026-12-23 23:56:17,433 UTC | INFO | Saved historical_weather_2025-10-25_2025-11-24_20261223T235617409373Z.json | Rows: 744
+2026-12-23 23:56:18,584 UTC | INFO | Saved historical_weather_2025-11-25_2025-12-25_20261223T235618558098Z.json | Rows: 744
+2026-12-23 23:56:19,738 UTC | INFO | Saved historical_weather_2025-12-26_2026-01-25_20261223T235619711688Z.json | Rows: 744
+2026-12-23 23:56:20,885 UTC | INFO | Saved historical_weather_2026-01-26_2026-02-25_20261223T235620859755Z.json | Rows: 744
+2026-12-23 23:56:22,078 UTC | INFO | Saved historical_weather_2026-02-26_2026-03-28_20261223T235622008297Z.json | Rows: 744
+2026-12-23 23:56:23,230 UTC | INFO | Saved historical_weather_2026-03-29_2026-04-28_20261223T235623202356Z.json | Rows: 744
+2026-12-23 23:56:24,431 UTC | INFO | Saved historical_weather_2026-04-29_2026-05-29_20261223T235624405208Z.json | Rows: 744
+2026-12-23 23:56:25,595 UTC | INFO | Saved historical_weather_2026-05-30_2026-06-29_20261223T235625569463Z.json | Rows: 744
+2026-12-23 23:56:26,742 UTC | INFO | Saved historical_weather_2026-06-30_2026-07-30_20261223T235626717039Z.json | Rows: 744
+2026-12-23 23:56:27,891 UTC | INFO | Saved historical_weather_2026-07-31_2026-08-30_20261223T235627864829Z.json | Rows: 744
+2026-12-23 23:56:29,055 UTC | INFO | Saved historical_weather_2026-08-31_2026-09-30_20261223T235629013006Z.json | Rows: 744
+2026-12-23 23:56:30,220 UTC | INFO | Saved historical_weather_2026-10-01_2026-10-31_20261223T235630191737Z.json | Rows: 744
+2026-12-23 23:56:31,427 UTC | INFO | Saved historical_weather_2026-11-01_2026-12-01_20261223T235631400798Z.json | Rows: 744
+2026-12-23 23:56:32,583 UTC | INFO | Saved historical_weather_2026-12-02_2026-12-22_20261223T235632557255Z.json | Rows: 504
+2026-12-23 23:56:35,026 UTC | INFO | Saved airport_metar_2022-08-04_2023-08-04_20261223T235634972344Z.csv | Rows: 16907
+2026-12-23 23:56:37,221 UTC | INFO | Saved airport_metar_2023-08-05_2024-08-04_20261223T235637167909Z.csv | Rows: 17514
+2026-12-23 23:56:39,303 UTC | INFO | Saved airport_metar_2024-08-05_2025-08-05_20261223T235639245985Z.csv | Rows: 16902
+2026-12-23 23:56:41,328 UTC | INFO | Saved airport_metar_2025-08-06_2026-08-06_20261223T235641287349Z.csv | Rows: 17524
+2026-12-23 23:56:42,840 UTC | INFO | Saved airport_metar_2026-08-07_2026-12-22_20261223T235642807338Z.csv | Rows: 6436
+2026-12-23 23:56:42,841 UTC | INFO | All primary sources downloaded.
+2026-12-24 00:10:14,727 UTC | INFO | Saved station_robots_2022-08-04_2026-12-22_20261224T001014704856Z.txt | Rows: 6
+2026-12-24 00:10:14,730 UTC | INFO | Robots.txt allows scraping: True
+2026-12-24 00:14:52,195 UTC | INFO | Saved station_robots_canonical_2022-08-04_2026-12-22_20261224T001452165266Z.txt | Rows: 6
+2026-12-24 00:14:52,198 UTC | INFO | Robots.txt allows scraping: True
+2026-12-24 00:14:54,398 UTC | INFO | Saved station_metadata_2022-08-04_2026-12-22_20261224T001454369531Z.html | Rows: 27
+2026-12-24 01:27:36,933 UTC | INFO | OFFLINE PIPELINE STARTED
+2026-12-24 01:27:37,070 UTC | INFO | Network access disabled.
+2026-12-24 01:27:37,071 UTC | INFO | START: profiling.py
+2026-12-24 01:27:38,894 UTC | INFO | Verified 112 raw files successfully.
+2026-12-24 01:27:48,317 UTC | INFO | 
+2026-12-24 01:27:48,317 UTC | INFO | ========== PROFILING SUMMARY ==========
+2026-12-24 01:27:48,321 UTC | INFO |             source  rows  columns  exact_duplicate_rows  duplicate_keys  total_missing_values
+2026-12-24 01:27:48,321 UTC | INFO |        air_quality 38448        6                     0               0                     0
+2026-12-24 01:27:48,321 UTC | INFO | historical_weather 38448        7                     0               0                     0
+2026-12-24 01:27:48,321 UTC | INFO |      airport_metar 75283       32                     0               0               1278334
+2026-12-24 01:27:48,321 UTC | INFO | 
+2026-12-24 01:27:48,322 UTC | INFO | Profiling completed successfully.
+2026-12-24 01:27:48,470 UTC | INFO | PASS: profiling.py | 11.40 seconds
+2026-12-24 01:27:48,471 UTC | INFO | START: scraping.py
+2026-12-24 01:27:49,363 UTC | INFO | Using cached HTML page.
+2026-12-24 01:27:49,363 UTC | INFO | 2026-12-24 01:27:49,363 UTC | INFO | Using cached HTML page.
+2026-12-24 01:27:49,439 UTC | INFO | 
+2026-12-24 01:27:49,440 UTC | INFO | Total stations extracted: 27
+2026-12-24 01:27:49,441 UTC | INFO | 
+2026-12-24 01:27:49,441 UTC | INFO | Target station:
+2026-12-24 01:27:49,445 UTC | INFO | station_id station_name latitude longitude elevation_m archive_start archive_end  network  raw_table_row                                                                    raw_file
+2026-12-24 01:27:49,445 UTC | INFO |       HECA        Cairo  30.1114   31.4139          74  Dec 31, 1972             EG__ASOS              8 data/raw/station_metadata_2022-08-04_2026-12-22_20261224T001454369531Z.html
+2026-12-24 01:27:49,447 UTC | INFO | 
+2026-12-24 01:27:49,448 UTC | INFO | Web scraping completed successfully.
+2026-12-24 01:27:49,618 UTC | INFO | PASS: scraping.py | 1.15 seconds
+2026-12-24 01:27:49,619 UTC | INFO | START: cleaning.py
+2026-12-24 01:28:01,299 UTC | INFO | 
+2026-12-24 01:28:01,302 UTC | INFO | ========== CLEANING SUMMARY ==========
+2026-12-24 01:28:01,303 UTC | INFO |             source  raw_rows  clean_rows  rejected_rows  rejected_values  fully_missing_columns  remaining_missing_values
+2026-12-24 01:28:01,304 UTC | INFO |        air_quality     38448       38448              0                0                      0                         0
+2026-12-24 01:28:01,304 UTC | INFO | historical_weather     38448       38448              0                0                      0                         0
+2026-12-24 01:28:01,306 UTC | INFO |      airport_metar     75283       75283              0               10                     10                   1278344
+2026-12-24 01:28:01,307 UTC | INFO | 
+2026-12-24 01:28:01,307 UTC | INFO | Cleaning completed successfully.
+2026-12-24 01:28:01,506 UTC | INFO | PASS: cleaning.py | 11.89 seconds
+2026-12-24 01:28:01,508 UTC | INFO | START: transformation.py
+2026-12-24 01:28:04,552 UTC | INFO | 
+2026-12-24 01:28:04,552 UTC | INFO | DST Transitions:
+2026-12-24 01:28:04,558 UTC | INFO |              previous_utc             timestamp_utc      previous_local     local_wall_time  utc_offset_minutes  utc_difference_hours  local_difference_hours          event  missing_local_hours  repeated_local_hours
+2026-12-24 01:28:04,559 UTC | INFO | 2023-04-27 21:00:00+00:00 2023-04-27 22:00:00+00:00 2023-04-27 23:00:00 2023-04-28 01:00:00                 180                   1.0                     2.0 Spring forward                  1.0                   0.0
+2026-12-24 01:28:04,560 UTC | INFO | 2023-10-26 20:00:00+00:00 2023-10-26 21:00:00+00:00 2023-10-26 23:00:00 2023-10-26 23:00:00                 120                   1.0                     0.0      Fall back                  0.0                   1.0
+2026-12-24 01:28:04,561 UTC | INFO | 2024-04-25 21:00:00+00:00 2024-04-25 22:00:00+00:00 2024-04-25 23:00:00 2024-04-26 01:00:00                 180                   1.0                     2.0 Spring forward                  1.0                   0.0
+2026-12-24 01:28:04,562 UTC | INFO | 2024-10-31 20:00:00+00:00 2024-10-31 21:00:00+00:00 2024-10-31 23:00:00 2024-10-31 23:00:00                 120                   1.0                     0.0      Fall back                  0.0                   1.0
+2026-12-24 01:28:04,562 UTC | INFO | 2025-04-24 21:00:00+00:00 2025-04-24 22:00:00+00:00 2025-04-24 23:00:00 2025-04-25 01:00:00                 180                   1.0                     2.0 Spring forward                  1.0                   0.0
+2026-12-24 01:28:04,563 UTC | INFO | 2025-10-30 20:00:00+00:00 2025-10-30 21:00:00+00:00 2025-10-30 23:00:00 2025-10-30 23:00:00                 120                   1.0                     0.0      Fall back                  0.0                   1.0
+2026-12-24 01:28:04,564 UTC | INFO | 2026-04-23 21:00:00+00:00 2026-04-23 22:00:00+00:00 2026-04-23 23:00:00 2026-04-24 01:00:00                 180                   1.0                     2.0 Spring forward                  1.0                   0.0
+2026-12-24 01:28:04,565 UTC | INFO | 2026-10-29 20:00:00+00:00 2026-10-29 21:00:00+00:00 2026-10-29 23:00:00 2026-10-29 23:00:00                 120                   1.0                     0.0      Fall back                  0.0                   1.0
+2026-12-24 01:28:04,589 UTC | INFO | 
+2026-12-24 01:28:04,590 UTC | INFO | Expected Hours: 38448
+2026-12-24 01:28:04,592 UTC | INFO | Missing Timestamps: 0
+2026-12-24 01:28:04,593 UTC | INFO | Missing Pollutant Gaps: 0
+2026-12-24 01:28:04,599 UTC | INFO | 
+2026-12-24 01:28:04,600 UTC | INFO | Text Processing Tests: 7/7 passed
+2026-12-24 01:28:14,874 UTC | INFO | 
+2026-12-24 01:28:14,876 UTC | INFO | ========== TRANSFORMATION SUMMARY ==========
+2026-12-24 01:28:14,878 UTC | INFO | Air Quality Rows: 38448
+2026-12-24 01:28:14,879 UTC | INFO | Weather Rows: 38448
+2026-12-24 01:28:14,880 UTC | INFO | METAR Rows: 75283
+2026-12-24 01:28:14,880 UTC | INFO | Long Format Rows: 76896
+2026-12-24 01:28:14,880 UTC | INFO | Daily Summary Rows: 1602
+2026-12-24 01:28:14,882 UTC | INFO | 
+2026-12-24 01:28:14,882 UTC | INFO | Dust Reports: 203
+2026-12-24 01:28:14,882 UTC | INFO | Sand Reports: 703
+2026-12-24 01:28:14,882 UTC | INFO | Haze Reports: 3885
+2026-12-24 01:28:14,883 UTC | INFO | Total Dusty Reports: 4791
+2026-12-24 01:28:14,883 UTC | INFO | 
+2026-12-24 01:28:14,883 UTC | INFO | Transformation completed successfully!
+2026-12-24 01:28:15,090 UTC | INFO | PASS: transformation.py | 13.58 seconds
+2026-12-24 01:28:15,093 UTC | INFO | START: integration.py
+2026-12-24 01:28:22,624 UTC | INFO | 
+2026-12-24 01:28:22,624 UTC | INFO | ========== INTEGRATION SUMMARY ==========
+2026-12-24 01:28:22,628 UTC | INFO |                            stage                          cardinality  left_rows  right_rows  output_rows  matched_left  matched_right  left_only  right_only
+2026-12-24 01:28:22,628 UTC | INFO | Air Quality + Historical Weather                           one-to-one      38448       38448        38448         38448          38448          0           0
+2026-12-24 01:28:22,629 UTC | INFO |   Hourly Dataset + Airport METAR nearest; at most one report per hour      38448       75283        38448         38228          38207        220       37076
+2026-12-24 01:28:22,630 UTC | INFO |                 Station Metadata                          many-to-one      38448           1        38448         38448              1          0           0
+2026-12-24 01:28:22,631 UTC | INFO | 
+2026-12-24 01:28:22,632 UTC | INFO | Final Hourly Rows: 38448
+2026-12-24 01:28:22,633 UTC | INFO | Maximum METAR Difference: 30.0
+2026-12-24 01:28:22,633 UTC | INFO | 
+2026-12-24 01:28:22,634 UTC | INFO | Integration completed successfully!
+2026-12-24 01:28:22,790 UTC | INFO | PASS: integration.py | 7.70 seconds
+2026-12-24 01:28:22,791 UTC | INFO | START: validation.py
+2026-12-24 01:28:24,572 UTC | INFO | 
+2026-12-24 01:28:24,573 UTC | INFO | ========== VALIDATION RESULTS ==========
+2026-12-24 01:28:24,574 UTC | INFO |                                      check  passed  failing_rows
+2026-12-24 01:28:24,575 UTC | INFO |                      Raw SHA-256 integrity    True             0
+2026-12-24 01:28:24,576 UTC | INFO |                   Unique station-hour keys    True             0
+2026-12-24 01:28:24,577 UTC | INFO |                           Valid station ID    True             0
+2026-12-24 01:28:24,577 UTC | INFO |             Timestamps inside study period    True             0
+2026-12-24 01:28:24,578 UTC | INFO |               Complete UTC hourly timeline    True             0
+2026-12-24 01:28:24,579 UTC | INFO |               Nonnegative pollution values    True             0
+2026-12-24 01:28:24,579 UTC | INFO |                 Pollution screening limits    True             0
+2026-12-24 01:28:24,580 UTC | INFO |                PM2.5 not greater than PM10    True             0
+2026-12-24 01:28:24,580 UTC | INFO |                 Humidity between 0 and 100    True             0
+2026-12-24 01:28:24,581 UTC | INFO |                     Nonnegative wind speed    True             0
+2026-12-24 01:28:24,582 UTC | INFO |         METAR difference within 30 minutes    True             0
+2026-12-24 01:28:24,582 UTC | INFO |          METAR matched to the same station    True             0
+2026-12-24 01:28:24,583 UTC | INFO | Verified Greater Cairo station coordinates    True             0
+2026-12-24 01:28:24,584 UTC | INFO |      Raw-clean-rejected row reconciliation    True             0
+2026-12-24 01:28:24,584 UTC | INFO |                 Valid final row provenance    True             0
+2026-12-24 01:28:24,585 UTC | INFO | 
+2026-12-24 01:28:24,585 UTC | INFO | Passed: 15 / 15
+2026-12-24 01:28:24,586 UTC | INFO | 
+2026-12-24 01:28:24,587 UTC | INFO | Validation completed successfully!
+2026-12-24 01:28:24,710 UTC | INFO | PASS: validation.py | 1.92 seconds
+2026-12-24 01:28:24,711 UTC | INFO | START: visualization.py
+2026-12-24 01:28:33,325 UTC | INFO | All 6 required figures created successfully!
+2026-12-24 01:28:33,661 UTC | INFO | PASS: visualization.py | 8.95 seconds
+2026-12-24 01:28:33,661 UTC | INFO | START: publishing.py
+2026-12-24 01:28:35,203 UTC | INFO | Published cairo_air_weather_hourly.csv: 38,448 rows, 51 columns
+2026-12-24 01:28:35,471 UTC | INFO | Published pollutants_long.csv: 76,896 rows, 8 columns
+2026-12-24 01:28:35,494 UTC | INFO | Published daily_pollution.csv: 1,602 rows, 9 columns
+2026-12-24 01:28:35,505 UTC | INFO | Data dictionary created successfully!
+2026-12-24 01:28:35,505 UTC | INFO | Publishing completed successfully!
+2026-12-24 01:28:35,632 UTC | INFO | PASS: publishing.py | 1.97 seconds
+2026-12-24 01:28:35,633 UTC | INFO | START: traceability.py
+2026-12-24 01:28:38,891 UTC | INFO |           final_timestamp             source  raw_row  verified
+2026-12-24 01:28:38,891 UTC | INFO | 2023-10-07 16:00:00+00:00        air_quality      641      True
+2026-12-24 01:28:38,892 UTC | INFO | 2023-10-07 16:00:00+00:00 historical_weather      641      True
+2026-12-24 01:28:38,892 UTC | INFO | 2023-10-07 16:00:00+00:00      airport_metar     3050      True
+2026-12-24 01:28:38,892 UTC | INFO | 2023-10-07 16:00:00+00:00   station_metadata        8      True
+2026-12-24 01:28:38,893 UTC | INFO | 2024-10-02 10:00:00+00:00        air_quality      371      True
+2026-12-24 01:28:38,893 UTC | INFO | 2024-10-02 10:00:00+00:00 historical_weather      371      True
+2026-12-24 01:28:38,894 UTC | INFO | 2024-10-02 10:00:00+00:00      airport_metar     2788      True
+2026-12-24 01:28:38,895 UTC | INFO | 2024-10-02 10:00:00+00:00   station_metadata        8      True
+2026-12-24 01:28:38,895 UTC | INFO | 2026-08-21 10:00:00+00:00        air_quality      515      True
+2026-12-24 01:28:38,896 UTC | INFO | 2026-08-21 10:00:00+00:00 historical_weather      515      True
+2026-12-24 01:28:38,896 UTC | INFO | 2026-08-21 10:00:00+00:00      airport_metar      692      True
+2026-12-24 01:28:38,897 UTC | INFO | 2026-08-21 10:00:00+00:00   station_metadata        8      True
+2026-12-24 01:28:38,897 UTC | INFO | 
+2026-12-24 01:28:38,898 UTC | INFO | ✓ Three random final rows traced successfully!
+2026-12-24 01:28:39,076 UTC | INFO | PASS: traceability.py | 3.44 seconds
+2026-12-24 01:28:39,078 UTC | INFO | ALL PIPELINE STAGES COMPLETED SUCCESSFULLY
+2026-12-24 03:19:09,429 UTC | INFO | OFFLINE PIPELINE STARTED
+2026-12-24 03:19:09,479 UTC | INFO | Network access disabled.
+2026-12-24 03:19:09,479 UTC | INFO | START: profiling.py
+2026-12-24 03:19:11,440 UTC | INFO | Verified 112 raw files successfully.
+2026-12-24 03:19:21,149 UTC | INFO | 
+2026-12-24 03:19:21,149 UTC | INFO | ========== PROFILING SUMMARY ==========
+2026-12-24 03:19:21,152 UTC | INFO |             source  rows  columns  exact_duplicate_rows  duplicate_keys  total_missing_values
+2026-12-24 03:19:21,156 UTC | INFO |        air_quality 38448        6                     0               0                     0
+2026-12-24 03:19:21,157 UTC | INFO | historical_weather 38448        7                     0               0                     0
+2026-12-24 03:19:21,159 UTC | INFO |      airport_metar 75283       32                     0               0               1278334
+2026-12-24 03:19:21,159 UTC | INFO | 
+2026-12-24 03:19:21,160 UTC | INFO | Profiling completed successfully.
+2026-12-24 03:19:21,299 UTC | INFO | PASS: profiling.py | 11.82 seconds
+2026-12-24 03:19:21,300 UTC | INFO | START: scraping.py
+2026-12-24 03:19:22,251 UTC | INFO | Using cached HTML page.
+2026-12-24 03:19:22,252 UTC | INFO | 2026-12-24 03:19:22,251 UTC | INFO | Using cached HTML page.
+2026-12-24 03:19:22,331 UTC | INFO | 
+2026-12-24 03:19:22,331 UTC | INFO | Total stations extracted: 27
+2026-12-24 03:19:22,331 UTC | INFO | 
+2026-12-24 03:19:22,331 UTC | INFO | Target station:
+2026-12-24 03:19:22,336 UTC | INFO | station_id station_name latitude longitude elevation_m archive_start archive_end  network  raw_table_row                                                                    raw_file
+2026-12-24 03:19:22,336 UTC | INFO |       HECA        Cairo  30.1114   31.4139          74  Dec 31, 1972             EG__ASOS              8 data/raw/station_metadata_2022-08-04_2026-12-22_20261224T001454369531Z.html
+2026-12-24 03:19:22,338 UTC | INFO | 
+2026-12-24 03:19:22,339 UTC | INFO | Web scraping completed successfully.
+2026-12-24 03:19:22,506 UTC | INFO | PASS: scraping.py | 1.21 seconds
+2026-12-24 03:19:22,507 UTC | INFO | START: cleaning.py
+2026-12-24 03:19:33,832 UTC | INFO | 
+2026-12-24 03:19:33,835 UTC | INFO | ========== CLEANING SUMMARY ==========
+2026-12-24 03:19:33,835 UTC | INFO |             source  raw_rows  clean_rows  rejected_rows  rejected_values  fully_missing_columns  remaining_missing_values
+2026-12-24 03:19:33,836 UTC | INFO |        air_quality     38448       38448              0                0                      0                         0
+2026-12-24 03:19:33,838 UTC | INFO | historical_weather     38448       38448              0                0                      0                         0
+2026-12-24 03:19:33,838 UTC | INFO |      airport_metar     75283       75283              0               10                     10                   1278344
+2026-12-24 03:19:33,838 UTC | INFO | 
+2026-12-24 03:19:33,839 UTC | INFO | Cleaning completed successfully.
+2026-12-24 03:19:34,023 UTC | INFO | PASS: cleaning.py | 11.52 seconds
+2026-12-24 03:19:34,025 UTC | INFO | START: transformation.py
+2026-12-24 03:19:37,804 UTC | INFO | 
+2026-12-24 03:19:37,804 UTC | INFO | DST Transitions:
+2026-12-24 03:19:37,810 UTC | INFO |              previous_utc             timestamp_utc      previous_local     local_wall_time  utc_offset_minutes  utc_difference_hours  local_difference_hours          event  missing_local_hours  repeated_local_hours
+2026-12-24 03:19:37,811 UTC | INFO | 2023-04-27 21:00:00+00:00 2023-04-27 22:00:00+00:00 2023-04-27 23:00:00 2023-04-28 01:00:00                 180                   1.0                     2.0 Spring forward                  1.0                   0.0
+2026-12-24 03:19:37,811 UTC | INFO | 2023-10-26 20:00:00+00:00 2023-10-26 21:00:00+00:00 2023-10-26 23:00:00 2023-10-26 23:00:00                 120                   1.0                     0.0      Fall back                  0.0                   1.0
+2026-12-24 03:19:37,812 UTC | INFO | 2024-04-25 21:00:00+00:00 2024-04-25 22:00:00+00:00 2024-04-25 23:00:00 2024-04-26 01:00:00                 180                   1.0                     2.0 Spring forward                  1.0                   0.0
+2026-12-24 03:19:37,812 UTC | INFO | 2024-10-31 20:00:00+00:00 2024-10-31 21:00:00+00:00 2024-10-31 23:00:00 2024-10-31 23:00:00                 120                   1.0                     0.0      Fall back                  0.0                   1.0
+2026-12-24 03:19:37,813 UTC | INFO | 2025-04-24 21:00:00+00:00 2025-04-24 22:00:00+00:00 2025-04-24 23:00:00 2025-04-25 01:00:00                 180                   1.0                     2.0 Spring forward                  1.0                   0.0
+2026-12-24 03:19:37,814 UTC | INFO | 2025-10-30 20:00:00+00:00 2025-10-30 21:00:00+00:00 2025-10-30 23:00:00 2025-10-30 23:00:00                 120                   1.0                     0.0      Fall back                  0.0                   1.0
+2026-12-24 03:19:37,814 UTC | INFO | 2026-04-23 21:00:00+00:00 2026-04-23 22:00:00+00:00 2026-04-23 23:00:00 2026-04-24 01:00:00                 180                   1.0                     2.0 Spring forward                  1.0                   0.0
+2026-12-24 03:19:37,815 UTC | INFO | 2026-10-29 20:00:00+00:00 2026-10-29 21:00:00+00:00 2026-10-29 23:00:00 2026-10-29 23:00:00                 120                   1.0                     0.0      Fall back                  0.0                   1.0
+2026-12-24 03:19:37,842 UTC | INFO | 
+2026-12-24 03:19:37,842 UTC | INFO | Expected Hours: 38448
+2026-12-24 03:19:37,843 UTC | INFO | Missing Timestamps: 0
+2026-12-24 03:19:37,845 UTC | INFO | Missing Pollutant Gaps: 0
+2026-12-24 03:19:37,855 UTC | INFO | 
+2026-12-24 03:19:37,856 UTC | INFO | Text Processing Tests: 7/7 passed
+2026-12-24 03:19:47,327 UTC | INFO | 
+2026-12-24 03:19:47,327 UTC | INFO | ========== TRANSFORMATION SUMMARY ==========
+2026-12-24 03:19:47,328 UTC | INFO | Air Quality Rows: 38448
+2026-12-24 03:19:47,328 UTC | INFO | Weather Rows: 38448
+2026-12-24 03:19:47,329 UTC | INFO | METAR Rows: 75283
+2026-12-24 03:19:47,329 UTC | INFO | Long Format Rows: 76896
+2026-12-24 03:19:47,329 UTC | INFO | Daily Summary Rows: 1602
+2026-12-24 03:19:47,330 UTC | INFO | 
+2026-12-24 03:19:47,330 UTC | INFO | Dust Reports: 203
+2026-12-24 03:19:47,330 UTC | INFO | Sand Reports: 703
+2026-12-24 03:19:47,331 UTC | INFO | Haze Reports: 3885
+2026-12-24 03:19:47,331 UTC | INFO | Total Dusty Reports: 4791
+2026-12-24 03:19:47,333 UTC | INFO | 
+2026-12-24 03:19:47,333 UTC | INFO | Transformation completed successfully!
+2026-12-24 03:19:47,532 UTC | INFO | PASS: transformation.py | 13.51 seconds
+2026-12-24 03:19:47,533 UTC | INFO | START: integration.py
+2026-12-24 03:19:55,753 UTC | INFO | 
+2026-12-24 03:19:55,754 UTC | INFO | ========== INTEGRATION SUMMARY ==========
+2026-12-24 03:19:55,757 UTC | INFO |                            stage                          cardinality  left_rows  right_rows  output_rows  matched_left  matched_right  left_only  right_only
+2026-12-24 03:19:55,757 UTC | INFO | Air Quality + Historical Weather                           one-to-one      38448       38448        38448         38448          38448          0           0
+2026-12-24 03:19:55,758 UTC | INFO |   Hourly Dataset + Airport METAR nearest; at most one report per hour      38448       75283        38448         38228          38207        220       37076
+2026-12-24 03:19:55,759 UTC | INFO |                 Station Metadata                          many-to-one      38448           1        38448         38448              1          0           0
+2026-12-24 03:19:55,759 UTC | INFO | 
+2026-12-24 03:19:55,760 UTC | INFO | Final Hourly Rows: 38448
+2026-12-24 03:19:55,760 UTC | INFO | Maximum METAR Difference: 30.0
+2026-12-24 03:19:55,761 UTC | INFO | 
+2026-12-24 03:19:55,762 UTC | INFO | Integration completed successfully!
+2026-12-24 03:19:55,898 UTC | INFO | PASS: integration.py | 8.36 seconds
+2026-12-24 03:19:55,899 UTC | INFO | START: validation.py
+2026-12-24 03:19:57,684 UTC | INFO | 
+2026-12-24 03:19:57,684 UTC | INFO | ========== VALIDATION RESULTS ==========
+2026-12-24 03:19:57,685 UTC | INFO |                                      check  passed  failing_rows
+2026-12-24 03:19:57,685 UTC | INFO |                      Raw SHA-256 integrity    True             0
+2026-12-24 03:19:57,685 UTC | INFO |                   Unique station-hour keys    True             0
+2026-12-24 03:19:57,686 UTC | INFO |                           Valid station ID    True             0
+2026-12-24 03:19:57,686 UTC | INFO |             Timestamps inside study period    True             0
+2026-12-24 03:19:57,686 UTC | INFO |               Complete UTC hourly timeline    True             0
+2026-12-24 03:19:57,687 UTC | INFO |               Nonnegative pollution values    True             0
+2026-12-24 03:19:57,687 UTC | INFO |                 Pollution screening limits    True             0
+2026-12-24 03:19:57,687 UTC | INFO |                PM2.5 not greater than PM10    True             0
+2026-12-24 03:19:57,688 UTC | INFO |                 Humidity between 0 and 100    True             0
+2026-12-24 03:19:57,688 UTC | INFO |                     Nonnegative wind speed    True             0
+2026-12-24 03:19:57,688 UTC | INFO |         METAR difference within 30 minutes    True             0
+2026-12-24 03:19:57,689 UTC | INFO |          METAR matched to the same station    True             0
+2026-12-24 03:19:57,689 UTC | INFO | Verified Greater Cairo station coordinates    True             0
+2026-12-24 03:19:57,689 UTC | INFO |      Raw-clean-rejected row reconciliation    True             0
+2026-12-24 03:19:57,690 UTC | INFO |                 Valid final row provenance    True             0
+2026-12-24 03:19:57,690 UTC | INFO | 
+2026-12-24 03:19:57,690 UTC | INFO | Passed: 15 / 15
+2026-12-24 03:19:57,691 UTC | INFO | 
+2026-12-24 03:19:57,691 UTC | INFO | Validation completed successfully!
+2026-12-24 03:19:57,825 UTC | INFO | PASS: validation.py | 1.93 seconds
+2026-12-24 03:19:57,826 UTC | INFO | START: visualization.py
+2026-12-24 03:20:06,262 UTC | INFO | All 6 required figures created successfully!
+2026-12-24 03:20:06,712 UTC | INFO | PASS: visualization.py | 8.89 seconds
+2026-12-24 03:20:06,713 UTC | INFO | START: publishing.py
+2026-12-24 03:20:08,523 UTC | INFO | Published cairo_air_weather_hourly.csv: 38,448 rows, 51 columns
+2026-12-24 03:20:08,794 UTC | INFO | Published pollutants_long.csv: 76,896 rows, 8 columns
+2026-12-24 03:20:08,815 UTC | INFO | Published daily_pollution.csv: 1,602 rows, 9 columns
+2026-12-24 03:20:08,823 UTC | INFO | Data dictionary created successfully!
+2026-12-24 03:20:08,823 UTC | INFO | Publishing completed successfully!
+2026-12-24 03:20:08,947 UTC | INFO | PASS: publishing.py | 2.23 seconds
+2026-12-24 03:20:08,948 UTC | INFO | START: traceability.py
+2026-12-24 03:20:11,561 UTC | INFO |           final_timestamp             source  raw_row  verified
+2026-12-24 03:20:11,562 UTC | INFO | 2023-10-07 16:00:00+00:00        air_quality      641      True
+2026-12-24 03:20:11,562 UTC | INFO | 2023-10-07 16:00:00+00:00 historical_weather      641      True
+2026-12-24 03:20:11,563 UTC | INFO | 2023-10-07 16:00:00+00:00      airport_metar     3050      True
+2026-12-24 03:20:11,564 UTC | INFO | 2023-10-07 16:00:00+00:00   station_metadata        8      True
+2026-12-24 03:20:11,565 UTC | INFO | 2024-10-02 10:00:00+00:00        air_quality      371      True
+2026-12-24 03:20:11,565 UTC | INFO | 2024-10-02 10:00:00+00:00 historical_weather      371      True
+2026-12-24 03:20:11,566 UTC | INFO | 2024-10-02 10:00:00+00:00      airport_metar     2788      True
+2026-12-24 03:20:11,567 UTC | INFO | 2024-10-02 10:00:00+00:00   station_metadata        8      True
+2026-12-24 03:20:11,567 UTC | INFO | 2026-08-21 10:00:00+00:00        air_quality      515      True
+2026-12-24 03:20:11,568 UTC | INFO | 2026-08-21 10:00:00+00:00 historical_weather      515      True
+2026-12-24 03:20:11,569 UTC | INFO | 2026-08-21 10:00:00+00:00      airport_metar      692      True
+2026-12-24 03:20:11,569 UTC | INFO | 2026-08-21 10:00:00+00:00   station_metadata        8      True
+2026-12-24 03:20:11,570 UTC | INFO | 
+2026-12-24 03:20:11,570 UTC | INFO | ✓ Three random final rows traced successfully!
+2026-12-24 03:20:11,745 UTC | INFO | PASS: traceability.py | 2.80 seconds
+2026-12-24 03:20:11,746 UTC | INFO | ALL PIPELINE STAGES COMPLETED SUCCESSFULLY

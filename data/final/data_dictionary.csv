@@ -1,0 +1,69 @@
+dataset,column,data_type,unit,description,missing_count
+cairo_air_weather_hourly.csv,air_source_time,object,,Original API timestamp,0
+cairo_air_weather_hourly.csv,pm2_5,float64,ug/m3,Fine particulate matter concentration,0
+cairo_air_weather_hourly.csv,pm10,float64,ug/m3,Particulate matter concentration,0
+cairo_air_weather_hourly.csv,station_id,object,,Study station identifier,0
+cairo_air_weather_hourly.csv,air_grid_latitude,float64,degrees,Air quality model grid latitude,0
+cairo_air_weather_hourly.csv,air_grid_longitude,float64,degrees,Air quality model grid longitude,0
+cairo_air_weather_hourly.csv,air_raw_file,object,,Original air quality source file,0
+cairo_air_weather_hourly.csv,air_raw_row,integer (nullable),,One-based air quality record position,0
+cairo_air_weather_hourly.csv,timestamp_utc,datetime ISO 8601,,Unique hourly timestamp in UTC,0
+cairo_air_weather_hourly.csv,timestamp_cairo,datetime ISO 8601,,Timestamp in Africa/Cairo timezone,0
+cairo_air_weather_hourly.csv,date_utc,date,,Calendar date in UTC,0
+cairo_air_weather_hourly.csv,hour_utc,int64,,Hour of day in UTC,0
+cairo_air_weather_hourly.csv,local_date,date,,Cairo local calendar date,0
+cairo_air_weather_hourly.csv,local_hour,int64,,Cairo local hour,0
+cairo_air_weather_hourly.csv,utc_offset_minutes,int64,minutes,Local offset from UTC,0
+cairo_air_weather_hourly.csv,temperature_2m,float64,C,Model air temperature at 2 metres,0
+cairo_air_weather_hourly.csv,relative_humidity_2m,float64,%,Model relative humidity at 2 metres,0
+cairo_air_weather_hourly.csv,wind_speed_10m,float64,km/h,Model wind speed at 10 metres,0
+cairo_air_weather_hourly.csv,weather_grid_latitude,float64,degrees,Weather model grid latitude,0
+cairo_air_weather_hourly.csv,weather_grid_longitude,float64,degrees,Weather model grid longitude,0
+cairo_air_weather_hourly.csv,weather_raw_file,object,,Original historical weather source file,0
+cairo_air_weather_hourly.csv,weather_raw_row,integer (nullable),,One-based weather record position,0
+cairo_air_weather_hourly.csv,weather_match_status,object,,Exact weather merge status,0
+cairo_air_weather_hourly.csv,metar_timestamp_utc,datetime ISO 8601,,Matched airport report timestamp,220
+cairo_air_weather_hourly.csv,metar_latitude,float64,degrees,Airport report latitude,220
+cairo_air_weather_hourly.csv,metar_longitude,float64,degrees,Airport report longitude,220
+cairo_air_weather_hourly.csv,airport_relative_humidity,float64,%,Airport relative humidity,242
+cairo_air_weather_hourly.csv,airport_wind_direction,float64,degrees,Airport wind direction,443
+cairo_air_weather_hourly.csv,airport_temperature_c,float64,C,Converted airport temperature,242
+cairo_air_weather_hourly.csv,airport_dewpoint_c,float64,C,Converted airport dewpoint,242
+cairo_air_weather_hourly.csv,airport_wind_speed_kmh,float64,km/h,Converted airport wind speed,242
+cairo_air_weather_hourly.csv,airport_pressure_hpa,float64,hPa,Converted airport altimeter pressure,239
+cairo_air_weather_hourly.csv,airport_visibility_km,float64,km,Converted airport visibility,234
+cairo_air_weather_hourly.csv,metar,object,,Original coded airport weather report,220
+cairo_air_weather_hourly.csv,dust_flag,boolean (nullable),,Dust detected in matched report,220
+cairo_air_weather_hourly.csv,sand_flag,boolean (nullable),,Sand detected in matched report,220
+cairo_air_weather_hourly.csv,haze_flag,boolean (nullable),,Haze detected in matched report,220
+cairo_air_weather_hourly.csv,dusty_hour,boolean (nullable),,"Matched report contains dust, sand or haze",220
+cairo_air_weather_hourly.csv,detected_weather_codes,object,,Detected METAR weather codes,34873
+cairo_air_weather_hourly.csv,metar_raw_file,object,,Original airport weather source file,220
+cairo_air_weather_hourly.csv,metar_raw_row,integer (nullable),,One-based airport record position,220
+cairo_air_weather_hourly.csv,metar_station_id,object,,Matched airport station identifier,220
+cairo_air_weather_hourly.csv,metar_time_diff_minutes,float64,minutes,Absolute METAR matching time difference,220
+cairo_air_weather_hourly.csv,metar_match_status,object,,Nearest report merge status,0
+cairo_air_weather_hourly.csv,station_name,object,,Official station name,0
+cairo_air_weather_hourly.csv,station_latitude,float64,degrees,Airport station latitude,0
+cairo_air_weather_hourly.csv,station_longitude,float64,degrees,Airport station longitude,0
+cairo_air_weather_hourly.csv,elevation_m,int64,m,Station elevation above sea level,0
+cairo_air_weather_hourly.csv,metadata_raw_file,object,,Cached original station HTML page,0
+cairo_air_weather_hourly.csv,metadata_raw_table_row,int64,,Zero-based station table row position,0
+cairo_air_weather_hourly.csv,metadata_match_status,object,,Station metadata merge status,0
+pollutants_long.csv,station_id,object,,Study station identifier,0
+pollutants_long.csv,timestamp_utc,datetime ISO 8601,,Unique hourly timestamp in UTC,0
+pollutants_long.csv,date_utc,date,,Calendar date in UTC,0
+pollutants_long.csv,raw_file,object,,Original source file,0
+pollutants_long.csv,raw_row,integer (nullable),,One-based source record position,0
+pollutants_long.csv,pollutant,object,,Pollutant identifier,0
+pollutants_long.csv,concentration,float64,ug/m3,Pollutant concentration,0
+pollutants_long.csv,unit,object,,Concentration measurement unit,0
+daily_pollution.csv,station_id,object,,Study station identifier,0
+daily_pollution.csv,date_utc,date,,Calendar date in UTC,0
+daily_pollution.csv,pm2_5_mean,float64,ug/m3,Daily mean PM2.5,0
+daily_pollution.csv,pm2_5_max,float64,ug/m3,Daily maximum PM2.5,0
+daily_pollution.csv,pm10_mean,float64,ug/m3,Daily mean PM10,0
+daily_pollution.csv,pm10_max,float64,ug/m3,Daily maximum PM10,0
+daily_pollution.csv,hourly_records,int64,,Number of hourly records per day,0
+daily_pollution.csv,pm2_5_valid_hours,int64,,Number of nonmissing PM2.5 hours,0
+daily_pollution.csv,pm10_valid_hours,int64,,Number of nonmissing PM10 hours,0
